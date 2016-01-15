@@ -2,10 +2,10 @@
 
 ## Wiki Pages
 
-* [Team Members / Organization]()
+* [Team Members & Organization](Team Members & Organization)
 * [Team Deliverables](Team Deliverables)
 * [Project Background & Introduction](Project Background & Introduction)
-* [Games]()
+* [Games & Platform](Games & Platform)
   * [Fibbage]()
   * [Mafia]()
 * [Implementation]()

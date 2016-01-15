@@ -11,9 +11,9 @@ David Taylor | [longlostbro](https://github.com/longlostbro)
 Andrew Wheeler | [Andrew, I couldn't find your GH username]()
 
 #### Team Platforms
-Use | Name | URL
+Use | Platform | URL
 :---|:-----|:-------
-Communications | Slack | [partygameplatform.slack.com](https://partygameplatform.slack.com)
-Documentation | GitHub Wiki | [github.com/davityle/party-game-platform/wiki](https://github.com/davityle/party-game-platform/wiki)
-Task Management | Trello | [trello.com/partygameplatform](https://trello.com/partygameplatform)
-Version Control | GitHub | [github.com/davityle/party-game-platform](https://github.com/davityle/party-game-platform)
+Communications  | Slack       | [partygameplatform.slack.com](https://partygameplatform.slack.com)
+Documentation   | GitHub Wiki | [github.com/davityle/party-game-platform/wiki](https://github.com/davityle/party-game-platform/wiki)
+Task Management | Trello      | [trello.com/partygameplatform](https://trello.com/partygameplatform)
+Version Control | GitHub      | [github.com/davityle/party-game-platform](https://github.com/davityle/party-game-platform)

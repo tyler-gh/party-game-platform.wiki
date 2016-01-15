@@ -13,7 +13,7 @@ Andrew Wheeler | [Andrew, I couldn't find your GH username]()
 #### Team Platforms
 Use | Name | URL
 :---|:-----|:-------
-Communications | Slack | [partygameplatform.slack.com](https://partygameplatform.slack.com
+Communications | Slack | [partygameplatform.slack.com](https://partygameplatform.slack.com)
 Documentation | GitHub Wiki | [github.com/davityle/party-game-platform/wiki](https://github.com/davityle/party-game-platform/wiki)
 Task Management | Trello | [trello.com/partygameplatform](https://trello.com/partygameplatform)
 Version Control | GitHub | [github.com/davityle/party-game-platform](https://github.com/davityle/party-game-platform)

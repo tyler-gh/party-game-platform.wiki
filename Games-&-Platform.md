@@ -1,0 +1,1 @@
+_Talk about the vision of the platform, summarize how we're going to start with two types of games, link to game pages_

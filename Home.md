@@ -13,7 +13,7 @@ For those inclined to watch rather than read, check out some videos of it in act
 
 * [Team Members / Organization]()
 * [Team Deliverables]()
-* [Project Background / Introduction]()
+* [Project Background & Introduction](Project Background & Introduction)
 * [Games]()
   * [Fibbage]()
   * [Mafia]()

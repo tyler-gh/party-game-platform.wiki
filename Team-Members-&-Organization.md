@@ -17,3 +17,6 @@ Communications  | Slack       | [partygameplatform.slack.com](https://partygamep
 Documentation   | GitHub Wiki | [github.com/davityle/party-game-platform/wiki](https://github.com/davityle/party-game-platform/wiki)
 Task Management | Trello      | [trello.com/partygameplatform](https://trello.com/partygameplatform)
 Version Control | GitHub      | [github.com/davityle/party-game-platform](https://github.com/davityle/party-game-platform)
+
+#### Organization Chart
+_Coming soon_

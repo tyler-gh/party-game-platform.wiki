@@ -1,5 +1,6 @@
- Name | GitHub Account 
-:-----|:--------------
+#### Team Members
+| Name | GitHub Account |
+:------|:---------------|
 Steven Carroll | [StevenC4](https://github.com/StevenC4)
 Tyler Davis | [davityle](https://github.com/davityle)
 Luke Dickinson | [lukeadickinson](https://github.com/lukeadickinson)
@@ -9,7 +10,7 @@ Justin Liu | [liukaichi](https://github.com/liukaichi)
 David Taylor | [longlostbro](https://github.com/longlostbro)
 Andrew Wheeler | [Andrew, I couldn't find your GH username]()
 
-| Team Platforms ||
+#### Team Platforms
 Use | Name | URL
 :---|:-----|:-------
 Communications | Slack | [partygameplatform.slack.com](https://partygameplatform.slack.com

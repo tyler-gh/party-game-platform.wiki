@@ -1,1 +1,1 @@
-_Talk about the vision of the platform, summarize how we're going to start with two types of games, link to game pages_
+_Talk about the vision of the platform, summarize how we're going to start with two types of games, then talk about the mechanics of the games. Maybe make a separate page for each game, to act as a behavioral spec_

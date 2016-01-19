@@ -1,5 +1,5 @@
 # Sections
-*[[ Fibbage#Overview ]]
+* [Overview](Fibbage#Overview)
 
 # Overview
 

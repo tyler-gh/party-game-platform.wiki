@@ -30,6 +30,8 @@ At this point, all users enter the (hopefully) short URL and once there, see a p
 
 Each user proceeds to enter a username as well as the code from the server. The code serves to identify to which game the user belongs. After submitting the two items, another simple screen shown that lists the name of the players in the game room, and a button to tell the server that all players have entered. The screen stays in this state until someone presses that button, and the server knows that is can continue
 
+[Back to the top](Fibbage#sections)
+
 # Game Start & Category Selection
 
 The players are shown the list of all players in the game room on the main display as well as on their own devices. A funny quote or something entertaining is said the mildly relates to the number of people in the party, for example:
@@ -41,6 +43,8 @@ The first round begins by showing a screen stating the start of round one, in ad
 The main display shows several strings of categories being shuffled around like clothes in a vertical washing machine cycle, while one person is selected to choose from one of the categories that are listed on their phone. The other players are shown a screen on their devices that state `$PLAYER_NAME is choosing a category`. If the chosen player fails to select a category before a hidden timer completes, the game will randomly select one for them and continue onward.
 
 On the backend, the server presumably selects a few random questions that have not yet appeared in this game and forwards their categories onto the client side, where the user selects one. When the user selects one category, the question that the category pertains to is then forwarded to the client side to be put into play, and the questions are all remembered or somehow marked so as to not reappear again in this particular game.
+
+[Back to the top](Fibbage#sections)
 
 # Playing a question (or Fibbage)
 
@@ -56,11 +60,15 @@ If the player enters an answer that is the truth (or essentially the same as the
 
 Also, similar to the category selection, when the players are shown the question on their devices, a displayed timer begins. If the player fails to submit a lie within the time limit, they forfeit the right to submit a lie and cannot receive points from another player as a result. The server will then submit a lie to populate the next phase of the question.
 
+[Back to the top](Fibbage#sections)
+
 ## Selecting an answer
 
 After each player has submitted a lie or the timer has completed, the main display and device displays change to show the question as well as listing of all of the submitted answers in a random order. The only difference between the main display and the personal display for this stage is that the personal display does not show the answer that the player submitted. Since the player submitted that as a lie, it should never be selected and is redundant as a result. 
 
 The players then select one of the answers, which they believe to be the truth. Once they have done so, their answer cannot be changed. After the selection, the personal display continues to show a listing of all the answers but they can now select multiple answers to indicate a like. These selections can be changed, and are not revealed to anyone. This screen does not have a timer and remains up until the presentation of the answers has completed and the points are to be tallied.
+
+[Back to the top](Fibbage#sections)
 
 ## Present the answers and results
 
@@ -70,6 +78,8 @@ Upon the completion of presenting all of the lies, the Truth is then highlighted
 
 It is then indicated that the rest of the lies (if any) were not selected by anyone, and the displays progress to show the results of the question. A scoreboard is shown in the order of the points of the previous question. This scoreboard indicated the player name and what answer they submitted for this current question. The points from this question are then added to the respective players' scores, and then the list is reordered to reflect the changed scores in descending order. The scoreboard also shows the number of "likes" each player received for their submitted lie.
 
+[Back to the top](Fibbage#sections)
+
 # Game Progression & Finish
 
 The game then selects another player to select a category (and as a result, a question) and repeats through the process described above. The first round continues like this for a certain number of questions before a screen is shown indicating the start of the second round, and that the points for having a lie selected and selecting the truth have both doubled. The second round proceeds like the first for a number of questions, and then like before, a screen indicates the final round. The final round consists of only one question however, and the points are worth triple the amount of the first round.
@@ -77,6 +87,8 @@ The game then selects another player to select a category (and as a result, a qu
 The game then proceeds as before for one question, up until the presentation of the results. Instead of the normal scoreboard screen that is normally seen, the final ranking is displayed with one player added at a time, ascending by the final score for a more dramatic effect. After that, another screen is then shown to reveal the player(s) who had the most "likes" for their responses.
 
 The game has now ended, and the game admin is given the option to start another game with the same players, or to exit the game room.
+
+[Back to the top](Fibbage#sections)
 
 # Questions
 * Does the Final Round use harder questions, or questions that are different from the others?
@@ -95,3 +107,5 @@ The game has now ended, and the game admin is given the option to start another 
     * Submissions that have gotten their most likes
     * Progression badges
   * Can use FB, Google, etc. login
+
+[Back to the top](Fibbage#sections)

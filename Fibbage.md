@@ -1,5 +1,14 @@
 # Sections
 * [Overview](Fibbage#Overview)
+* [Starting & Joining a Game](Fibbage#Starting & Joining a Game)
+* [Game Start & Category Selection](Fibbage#Game Start & Category Selection)
+* [Playing a question (or Fibbage)](Fibbage#Playing a question (or Fibbage))
+  * [Making up a lie](Fibbage#Making up a lie)
+  * [Selecting an answer](Fibbage#Selecting an answer)
+  * [Present the answers and results](Fibbage#Present the answers and results)
+* [Game Progression & Finish](Fibbage#Game Progression & Finish)
+* [Questions](Fibbage#Questions)
+* [Possible Features](Fibbage#Possible Features)
 
 # Overview
 

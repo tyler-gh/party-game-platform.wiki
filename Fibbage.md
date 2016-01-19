@@ -2,13 +2,13 @@
 * [Overview](Fibbage#overview)
 * [Starting & Joining a Game](Fibbage#starting--joining-a-game)
 * [Game Start & Category Selection](Fibbage#game-start--category-selection)
-* [Playing a question (or Fibbage)](Fibbage#Playing a question (or Fibbage))
-  * [Making up a lie](Fibbage#Making up a lie)
-  * [Selecting an answer](Fibbage#Selecting an answer)
-  * [Present the answers and results](Fibbage#Present the answers and results)
-* [Game Progression & Finish](Fibbage#Game Progression & Finish)
-* [Questions](Fibbage#Questions)
-* [Possible Features](Fibbage#Possible Features)
+* [Playing a question (or Fibbage)](Fibbage#playing-a-question-or-fibbage)
+  * [Making up a lie](Fibbage#making-up-a-lie)
+  * [Selecting an answer](Fibbage#selecting-an-answer)
+  * [Present the answers and results](Fibbage#present-the-answers-and-results)
+* [Game Progression & Finish](Fibbage#game-progression--finish)
+* [Questions](Fibbage#questions)
+* [Possible Features](Fibbage#possible-features)
 
 # Overview
 

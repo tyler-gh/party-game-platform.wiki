@@ -1,3 +1,6 @@
+# Sections
+*[[ Fibbage#Overview ]]
+
 # Overview
 
 As explained briefly in the [[ Games & Platform ]] page, Fibbage is a trivia game. Players are presented with a trivia factoid that has a missing component. Players are prompted to enter in a phrase that is not true, but would convince other players that it is true. In the second phase of the question, after every player has entered in their lie (or the first phase has timed out), the players are presented with a set of potential answers. The real answer is one of several fake answers provided by the application or the other players. Players then select one. If he or she selects a lie, the player who created the lie is granted points. If the player selects the truth, then that player receives points. Afterwards, the game proceeds to the next question.

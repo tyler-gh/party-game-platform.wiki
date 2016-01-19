@@ -10,4 +10,6 @@ The pages listed below describe the various aspects of our team, the project, an
 * [Team Deliverables](Team Deliverables)
 * [Project Background & Introduction](Project Background & Introduction)
 * [Games & Platform](Games & Platform)
+  * [[ Fibbage ]]
+  * [[ Mafia ]]
 * [Architecture & Implementation](Architecture & Implementation)

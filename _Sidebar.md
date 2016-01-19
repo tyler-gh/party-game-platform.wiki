@@ -1,1 +1,8 @@
 * [[ Home ]]
+* [[ Team Members & Organization ]]
+* [[ Team Deliverables ]]
+* [[ Project Background & Introduction ]]
+* [[ Games & Platform ]]
+  * [[ Fibbage ]]
+  * [[ Mafia ]]
+* [[ Architecture & Implementation ]]

@@ -7,3 +7,23 @@ The game continues as described for a few questions or so, and then declares the
 The exact configuration of points and rounds described in the second paragraph could likely be tweaked by our team, or even left to the user to set up.
 
 # Starting & Joining a Game
+
+Once the server is started for the inspiration of this project, all the players shown a URL ([jackbox.tv](http://jackbox.tv)) to go to, as well as a four letter code. For our project, we would most likely need a user to create an account or go to some sort of game admin page and start a room, which would also show a URL and some sort of code.
+
+At this point, all users enter the (hopefully) short URL and once there, see a page similar to this in functionality:
+
+![Game Room Screen](http://i.imgur.com/iL2MbhA.png)
+
+Each user proceeds to enter a username as well as the code from the server. The code serves to identify to which game the user belongs. After submitting the two items, another simple screen shown that lists the name of the players in the game room, and a button to tell the server that all players have entered. The screen stays in this state until someone presses that button, and the server knows that is can continue
+
+# Game Start & Category Selection
+
+The players are shown the list of all players in the game room on the main display as well as on their own devices. A funny quote or something entertaining is said the mildly relates to the number of people in the party, for example:
+
+> "3's company but 8 is way too many! Too late now, so here we go!"
+
+The main display shows several strings of categories being shuffled around like clothes in a vertical washing machine cycle, while one person is selected to choose from one of the categories that are listed on their phone. The other players are shown a screen on their devices that state `$PLAYER_NAME is choosing a category`. If the chosen player fails to select a category before a hidden timer completes, the game will randomly select one for them and continue onward.
+
+On the backend, the server presumably selects a few random questions that have not yet appeared in this game and forwards their categories onto the client side, where the user selects one. When the user selects one category, the question that the category pertains to is then forwarded to the client side to be put into play, and the questions are all remembered or somehow marked so as to not reappear again in this particular game.
+
+# Playing a question (or Fibbage)

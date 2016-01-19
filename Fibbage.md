@@ -1,7 +1,7 @@
 # Sections
-* [Overview](Fibbage#Overview)
-* [Starting & Joining a Game](Fibbage#Starting & Joining a Game)
-* [Game Start & Category Selection](Fibbage#Game Start & Category Selection)
+* [Overview](Fibbage#overview)
+* [Starting & Joining a Game](Fibbage#starting--joining-a-game)
+* [Game Start & Category Selection](Fibbage#game-start--category-selection)
 * [Playing a question (or Fibbage)](Fibbage#Playing a question (or Fibbage))
   * [Making up a lie](Fibbage#Making up a lie)
   * [Selecting an answer](Fibbage#Selecting an answer)

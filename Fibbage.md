@@ -18,6 +18,8 @@ The game continues as described for a few questions or so, and then declares the
 
 The exact configuration of points and rounds described in the second paragraph could likely be tweaked by our team, or even left to the user to set up.
 
+[Back to the top](Fibbage#sections)
+
 # Starting & Joining a Game
 
 Once the server is started for the inspiration of this project, all the players shown a URL ([jackbox.tv](http://jackbox.tv)) to go to, as well as a four letter code. For our project, we would most likely need a user to create an account or go to some sort of game admin page and start a room, which would also show a URL and some sort of code.

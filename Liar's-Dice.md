@@ -41,7 +41,7 @@ The players are shown the list of all players in the game room on the main displ
 
 # Gameplay
 
-Liar's dice is played in rounds.  At the beginning of the first round, each player has five dice to roll.  At the end of each round, the player who lost the round will lose one die.  The game ends when all players except for one have lost all their dice.  When a player loses all of his dice, he is out of the game and cannot contribute to gameplay in the remaining rounds.
+Liar's dice is played in rounds.  At the beginning of the first round, each player has five dice to roll.  At the end of each round, the player who lost the round will lose one die.  The game ends when all players except for one have lost all of their dice.  When a player loses all of his dice, he is out of the game and cannot contribute to gameplay in the remaining rounds.
 
 ## Starting a Round
 
@@ -52,7 +52,7 @@ On the **first round**, the first person to enter the game waiting room will be 
 
 ## Playing a Round
 
-
+Players take turns sequentially until the round ends.  At the beginning of the round, all players are required to roll their dice.  A player will only be able to see his or her dice.  
 
 [Back to the top](Liar's Dice#sections)
 
@@ -65,6 +65,12 @@ On the **first round**, the first person to enter the game waiting room will be 
 [Back to the top](Liar's Dice#sections)
 
 # Game Progression & Finish
+
+[Back to the top](Liar's Dice#sections)
+
+# Questions
+
+* Do we show each player the total number of dice on the board?
 
 [Back to the top](Liar's Dice#sections)
 

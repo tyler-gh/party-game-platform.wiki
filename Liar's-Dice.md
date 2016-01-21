@@ -1,0 +1,71 @@
+# Sections
+* [Overview](Liar's Dice#overview)
+* [Starting & Joining a Game](Liar's Dice#starting--joining-a-game)
+* [Game Start & Category Selection](Liar's Dice#game-start--category-selection)
+* [Playing a question (or Liar's Dice)](Liar's Dice#playing-a-question-or-Liar's Dice)
+  * [Making up a lie](Liar's Dice#making-up-a-lie)
+  * [Selecting an answer](Liar's Dice#selecting-an-answer)
+  * [Present the answers and results](Liar's Dice#present-the-answers-and-results)
+* [Game Progression & Finish](Liar's Dice#game-progression--finish)
+* [Questions](Liar's Dice#questions)
+* [Possible Features](Liar's Dice#possible-features)
+
+# Overview
+
+This is still being rewritten from the Fibbage page.  Patience :)
+
+As explained briefly in the [[ Games & Platform ]] page, Liar's Dice is a trivia game. Players are presented with a trivia factoid that has a missing component. Players are prompted to enter in a phrase that is not true, but would convince other players that it is true. In the second phase of the question, after every player has entered in their lie (or the first phase has timed out), the players are presented with a set of potential answers. The real answer is one of several fake answers provided by the application or the other players. Players then select one. If he or she selects a lie, the player who created the lie is granted points. If the player selects the truth, then that player receives points. Afterwards, the game proceeds to the next question.
+
+[Back to the top](Liar's Dice#sections)
+
+# Starting & Joining a Game
+
+Once the server is started for the inspiration of this project, all the players shown a URL ([jackbox.tv](http://jackbox.tv)) to go to, as well as a four letter code. For our project, we would most likely need a user to create an account or go to some sort of game admin page and start a room, which would also show a URL and some sort of code.
+
+At this point, all users enter the (hopefully) short URL and once there, see a page similar to this in functionality:
+
+![Game Room Screen](http://i.imgur.com/iL2MbhA.png)
+
+Each user proceeds to enter a username as well as the code from the server. The code serves to identify to which game the user belongs. After submitting the two items, another simple screen shown that lists the name of the players in the game room, and a button to tell the server that all players have entered. The screen stays in this state until someone presses that button, and the server knows that is can continue
+
+[Back to the top](Liar's Dice#sections)
+
+# Game Start & Category Selection
+
+The players are shown the list of all players in the game room on the main display as well as on their own devices. A funny quote or something entertaining is said the mildly relates to the number of people in the party, for example:
+
+> "3's company but 8 is way too many! Too late now, so here we go!"
+
+[Back to the top](Liar's Dice#sections)
+
+# Playing a question (or Liar's Dice)
+
+## Making up a lie
+
+[Back to the top](Liar's Dice#sections)
+
+## Selecting an answer
+
+[Back to the top](Liar's Dice#sections)
+
+## Present the answers and results
+
+[Back to the top](Liar's Dice#sections)
+
+# Game Progression & Finish
+
+[Back to the top](Liar's Dice#sections)
+
+# Possible Features
+* Allow a user to associate their player with an account 
+  * Keep track of stats progressively across games:
+    * How they fared where
+    * How they did against who
+    * How many likes they get
+      * Total
+      * Average
+    * Submissions that have gotten their most likes
+    * Progression badges
+  * Can use FB, Google, etc. login
+
+[Back to the top](Liar's Dice#sections)

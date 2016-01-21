@@ -4,5 +4,6 @@
 * [[ Project Background & Introduction ]]
 * [[ Games & Platform ]]
   * [[ Fibbage ]]
+  * [[ Liar's Dice ]]
   * [[ Mafia ]]
 * [[ Architecture & Implementation ]]

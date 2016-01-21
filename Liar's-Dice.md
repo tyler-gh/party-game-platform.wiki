@@ -7,7 +7,7 @@
     * [First Turn](Liar's Dice#first-turn)
 	* [Subsequent Turns](Liar's Dice#subsequent-turns)
 	* [Challenging a Guess](Liar's Dice#challenging-a-guess)
-  * [Last Round](Liar's Dice#las-round)
+  * [Last Round](Liar's Dice#last-round)
 * [Questions](Liar's Dice#questions)
 * [Possible Features](Liar's Dice#possible-features)
 
@@ -73,7 +73,7 @@ If the losing player has lost his last die, he is out of the game and must spect
 
 ## Last Round
 
-The last round is played like any other round except for in the circumstance that there are only two players left and they have one die each.
+The last round is played like any other round except for in the circumstance that there are only two players left and they have one die each.  In this case, after the two players roll their dice, they must try to guess a number that is less than or equal to the sum of their two dice.  Each guess must be higher than the previous one, and each player may challenge the other player's guess if they believe the guessed sum is greater than the actual sum of the remaining two dice.
 
 [Back to the top](Liar's Dice#sections)
 

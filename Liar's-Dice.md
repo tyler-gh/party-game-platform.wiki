@@ -2,7 +2,7 @@
 * [Overview](Liar's Dice#overview)
 * [Starting & Joining a Game](Liar's Dice#starting--joining-a-game)
 * [Game Start & Category Selection](Liar's Dice#game-start--category-selection)
-* [Playing a question (or Liar's Dice)](Liar's Dice#playing-a-question-or-Liar's Dice)
+* [Starting a Round](Liar's Dice#starting-a-round)
   * [Making up a lie](Liar's Dice#making-up-a-lie)
   * [Selecting an answer](Liar's Dice#selecting-an-answer)
   * [Present the answers and results](Liar's Dice#present-the-answers-and-results)
@@ -38,7 +38,12 @@ The players are shown the list of all players in the game room on the main displ
 
 [Back to the top](Liar's Dice#sections)
 
-# Playing a question (or Liar's Dice)
+# Starting a Round
+
+On the first round, the first person to enter the game waiting room will be the first person to start.  From there, play continues in order of who entered the waiting room next.  For each subsequent round, the first person to start is determined based on one of two possibilities:
+
+* If the game ended with an unsuccessful challenge, the person who was challenged will be the person to start the next round.
+* If the game ended with a successful challenge, the person who challenged will be the person to start the next round.
 
 ## Making up a lie
 

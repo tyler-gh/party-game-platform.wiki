@@ -5,6 +5,8 @@
 * [Gameplay](Liar's Dice#gameplay)
   * [Starting a Round](Liar's Dice#starting-a-round)
   * [Playing a Round](Liar's Dice#playing-a-round)
+    * [First Turn](Liar's Dice#first-turn)
+	* [Subsequent Turns](Liar's Dice#subsequent-turns)
   * [Selecting an answer](Liar's Dice#selecting-an-answer)
   * [Present the answers and results](Liar's Dice#present-the-answers-and-results)
 * [Game Progression & Finish](Liar's Dice#game-progression--finish)
@@ -53,6 +55,14 @@ On the **first round**, the first person to enter the game waiting room will be 
 ## Playing a Round
 
 Players take turns sequentially until the round ends.  At the beginning of the round, all players are required to roll their dice.  A player will only be able to see his or her dice.  
+
+### First Turn
+
+On the first turn in a round, the player who starts will be able to make a guess about the quantity of dice on the table that have a particular number face-up.  For example, if the player who takes the first turn in the round sees that he has two 5s, a 2, and a 3, he may decided to guess that there are four 5s total on the board.  He will then proceed by entering this guess into the screen on his phone and clicking 'Done'.  While he does not know for certain that there are four dice with the number 5 on them on the board total, it is a logical guess based on the number of dice on the board and the number of 5s he has.
+
+### Subsequent Turns
+
+
 
 [Back to the top](Liar's Dice#sections)
 

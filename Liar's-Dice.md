@@ -58,10 +58,15 @@ Players take turns sequentially until the round ends.  At the beginning of the r
 
 ### First Turn
 
-On the first turn in a round, the player who starts will be able to make a guess about the quantity of dice on the table that have a particular number face-up.  For example, if the player who takes the first turn in the round sees that he has two 5s, a 2, and a 3, he may decided to guess that there are four 5s total on the board.  He will then proceed by entering this guess into the screen on his phone and clicking 'Done'.  While he does not know for certain that there are four dice with the number 5 on them on the board total, it is a logical guess based on the number of dice on the board and the number of 5s he has.
+On the first turn in a round, the player who starts will be able to make a guess about the quantity of dice on the table that have a particular face value.  For example, if the player who takes the first turn in the round sees that he has two 5s, a 2, and a 3, he may decided to guess that there are four 5s total on the table.  He will then proceed by entering this guess into the screen on his phone and clicking 'Done'.  While he does not know for certain that there are four dice with the number 5 on them on the table total, it is a logical guess based on the number of dice on the table and the number of 5s he has.
 
 ### Subsequent Turns
 
+Subsequent turns are similar to the first turn but have a couple of differences.  On each subsequent turn, the player whose turn it is may look at the guess of the previous player's turn and either chose to challenge it or make their own guess.
+If they choose to make their own guess, their guess must be either a greater quantity of the same face value as the previous turn or any number of a higher face value.
+ex. If the previous guess is four 4s, the following would be valid guesses:
+* five (or more) 4s
+* one or more 5s or 6s
 
 
 [Back to the top](Liar's Dice#sections)
@@ -80,7 +85,7 @@ On the first turn in a round, the player who starts will be able to make a guess
 
 # Questions
 
-* Do we show each player the total number of dice on the board?
+* Do we show each player the total number of dice on the table?
 
 [Back to the top](Liar's Dice#sections)
 

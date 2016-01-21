@@ -53,6 +53,7 @@ On the **first round**, the first person to enter the game waiting room will be 
 
 * If the game ended with an unsuccessful (challenge)[Liar's Dice#challeinging-a-guess], the person who was challenged will be the person to start the next round.
 * If the game ended with a successful (challenge)[Liar's Dice#challeinging-a-guess], the person who challenged will be the person to start the next round.
+
 On the first turn in a round, the player who starts will be able to make a guess about the quantity of dice on the table that have a particular face value.  For example, if the player who takes the first turn in the round sees that he has two 5s, a 2, and a 3, he may decided to guess that there are four 5s total on the table.  He will then proceed by entering this guess into the screen on his phone and clicking 'Done'.  While he does not know for certain that there are four dice with the number 5 on them on the table total, it is a logical guess based on the number of dice on the table and the number of 5s he has.
 
 ### Subsequent Turns
@@ -60,8 +61,10 @@ On the first turn in a round, the player who starts will be able to make a guess
 Subsequent turns are similar to the first turn but have a couple of differences.  On each subsequent turn, the player whose turn it is may look at the guess of the previous player's turn and either chose to challenge it or make their own guess.
 If they choose to make their own guess, their guess must be either a greater quantity of the same face value as the previous turn or any number of a higher face value.
 For example, if the previous guess is four 4s, the following would be valid guesses:
+
 * five (or more) 4s
 * one or more 5s or 6s
+
 On a players turn, he may also (challenge)[Liar's Dice#challenging-a-guess] the last player's guess if he believes there aren't that many of a certain face value on the table.  The round ends when a player challenges a guess.
 
 ### Challenging a Guess

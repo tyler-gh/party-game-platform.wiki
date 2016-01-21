@@ -43,9 +43,13 @@ The players are shown the list of all players in the game room on the main displ
 
 Liar's dice is played in rounds.  At the beginning of the first round, each player has five dice to roll.  At the end of each round, the player who lost the round will lose one die.  The game ends when all players except for one have lost all of their dice.  When a player loses all of his dice, he is out of the game and cannot contribute to gameplay in the remaining rounds.
 
+[Back to the top](Liar's Dice#sections)
+
 ## Playing a Round
 
 Players take turns sequentially until the round ends.  At the beginning of the round, all players are required to roll their dice.  A player will only be able to see his or her dice.  
+
+[Back to the top](Liar's Dice#sections)
 
 ### First Turn
 
@@ -55,6 +59,8 @@ On the **first round**, the first person to enter the game waiting room will be 
 * If the game ended with a successful (challenge)[Liar's Dice#challeinging-a-guess], the person who challenged will be the person to start the next round.
 
 On the first turn in a round, the player who starts will be able to make a guess about the quantity of dice on the table that have a particular face value.  For example, if the player who takes the first turn in the round sees that he has two 5s, a 2, and a 3, he may decided to guess that there are four 5s total on the table.  He will then proceed by entering this guess into the screen on his phone and clicking 'Done'.  While he does not know for certain that there are four dice with the number 5 on them on the table total, it is a logical guess based on the number of dice on the table and the number of 5s he has.
+
+[Back to the top](Liar's Dice#sections)
 
 ### Subsequent Turns
 
@@ -66,6 +72,8 @@ For example, if the previous guess is four 4s, the following would be valid gues
 * one or more 5s or 6s
 
 On a players turn, he may also (challenge)[Liar's Dice#challenging-a-guess] the last player's guess if he believes there aren't that many of a certain face value on the table.  The round ends when a player challenges a guess.
+
+[Back to the top](Liar's Dice#sections)
 
 ### Challenging a Guess
 

@@ -17,10 +17,4 @@ Task Management | Trello      | [trello.com/partygameplatform](https://trello.co
 Version Control | GitHub      | [github.com/davityle/party-game-platform](https://github.com/davityle/party-game-platform)
 
 #### Organization Chart
-Team Name | Team Lead | Members
-:---------|:----------|:-------
-| Product Management | Sean Lane | |
-| Backend Developement | Tyler Davis | Luke Dickinson |
-| Frontend Developement | Stephen Jensen| Steven Carroll<br>Andrew Wheeler<br>Sean Lane |
-| Q&A Developement | Luke Dickinson | Sean Lane |
-| Special Teams | Steven Carroll | |
+_Coming soon_

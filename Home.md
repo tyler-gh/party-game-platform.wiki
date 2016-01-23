@@ -11,5 +11,6 @@ The pages listed below describe the various aspects of our team, the project, an
 * [Project Background & Introduction](Project Background & Introduction)
 * [Games & Platform](Games & Platform)
   * [[ Fibbage ]]
+  * [[ Liar's Dice ]]
   * [[ Mafia ]]
 * [Architecture & Implementation](Architecture & Implementation)

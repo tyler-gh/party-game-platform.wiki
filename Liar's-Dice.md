@@ -55,8 +55,8 @@ Players take turns sequentially until the round ends.  At the beginning of the r
 
 On the **first round**, the first person to enter the game waiting room will be the first person to start the round.  From there, play continues in order of who entered the waiting room next.  **For each subsequent round**, the first person to start is determined based on one of two possibilities:
 
-* If the game ended with an unsuccessful (challenge)[Liar's Dice#challeinging-a-guess], the person who was challenged will be the person to start the next round.
-* If the game ended with a successful (challenge)[Liar's Dice#challeinging-a-guess], the person who challenged will be the person to start the next round.
+* If the game ended with an unsuccessful [challenge](Liar's Dice#challeinging-a-guess), the person who was challenged will be the person to start the next round.
+* If the game ended with a successful [challenge](Liar's Dice#challeinging-a-guess), the person who challenged will be the person to start the next round.
 
 On the first turn in a round, the player who starts will be able to make a guess about the quantity of dice on the table that have a particular face value.  For example, if the player who takes the first turn in the round sees that he has two 5s, a 2, and a 3, he may decided to guess that there are four 5s total on the table.  He will then proceed by entering this guess into the screen on his phone and clicking 'Done'.  While he does not know for certain that there are four dice with the number 5 on them on the table total, it is a logical guess based on the number of dice on the table and the number of 5s he has.
 
@@ -71,14 +71,14 @@ For example, if the previous guess is four 4s, the following would be valid gues
 * five (or more) 4s
 * one or more 5s or 6s
 
-On a players turn, he may also (challenge)[Liar's Dice#challenging-a-guess] the last player's guess if he believes there aren't that many of a certain face value on the table.  The round ends when a player challenges a guess.
+On a players turn, he may also [challenge](Liar's Dice#challenging-a-guess) the last player's guess if he believes there aren't that many of a certain face value on the table.  The round ends when a player challenges a guess.
 
 [Back to the top](Liar's Dice#sections)
 
 ### Challenging a Guess
 
 If the player before you makes a guess that you think is false, you may choose to challenge the guess instead of making a higher guess.  When you choose to challenge the guess, the round ends and one person ends up losing a die.  If you challenged the previous player's guess and he turned out to be incorrect (if he guessed seven 6s and there were only four 6s on the table), he will lose one of his dice.  If you challenged the previous player's guess and he turned out to be correct (if he guessed seven 6s and there were seven or more 6s on the table), you will lose one of your dice.
-If the losing player has lost his last die, he is out of the game and must spectate.  Play continues by starting a new round (See (Starting a Round)[Liar's Dice#starting-a-round] and (First Turn)[Liar's Dice#first-turn]).
+If the losing player has lost his last die, he is out of the game and must spectate.  Play continues by starting a new round (See [Starting a Round](Liar's Dice#starting-a-round) and [First Turn](Liar's Dice#first-turn)).
 
 [Back to the top](Liar's Dice#sections)
 

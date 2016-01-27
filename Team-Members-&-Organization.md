@@ -17,4 +17,4 @@ Task Management | Trello      | [trello.com/partygameplatform](https://trello.co
 Version Control | GitHub      | [github.com/davityle/party-game-platform](https://github.com/davityle/party-game-platform)
 
 #### Organization Chart
-![Organization Chart](http://i.imgur.com/3BvHm1l.png)
+![Organization Chart](http://i.imgur.com/5RneKfL.png)

@@ -1,20 +1,23 @@
 # Sections
 * [Project Overview](Requirements Document#overview)
 * [Organization Requirements](Requirements Document#organization-requirements)
-* [User Stories](Requirements Document#user-stories)
+* [Use Cases](Requirements Document#use-cases)
 * [Functional Requirements](Requirements Document#functional-requirements)
 * [Non-Functional Requirements](Requirements Document#non-functional-requirements)
 
-# Project Overview
-### Background
+# 1. Project Overview
 
-### Objective
+### 1.1 Purpose
 
-### Target Audience
+### 1.2 Scope
+
+### 1.3 General Description of Function
+
+### 1.4 Target Audience
 
 [Back to the top](Requirements Document#sections)
 
-# Organization Requirements
+# 2. Organization Requirements
 
 ### Minimum Viable Product (Semester Deliverable?)
 

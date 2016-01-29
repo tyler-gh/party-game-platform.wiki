@@ -1,10 +1,10 @@
 # Sections
-1. [Introduction](Requirements Document#introduction)
-2. [Organization Requirements](Requirements Document#organization-requirements)
-3. [General Description](Requirements Document#general-description)
-4. [User Requirements](Requirements Document#user-requirements)
-5. [Specific Requirements](Requirements Document#specific-requirements)
-6. [Appendix](Requirements Document#appendix)
+1. [Introduction](Requirements Document#1-introduction)
+2. [Organization Requirements](Requirements Document#2-organization-requirements)
+3. [General Description](Requirements Document#3-general-description)
+4. [User Requirements](Requirements Document#4-user-requirements)
+5. [Specific Requirements](Requirements Document#5-specific-requirements)
+6. [Appendix](Requirements Document#6-appendix)
 
 # 1. Introduction
 

@@ -2,9 +2,9 @@
 1. [Introduction](Requirements Document#introduction)
 2. [Organization Requirements](Requirements Document#organization-requirements)
 3. [General Description](Requirements Document#general-description)
-4. [Use Cases](Requirements Document#use-cases)
-5. [Functional Requirements](Requirements Document#functional-requirements)
-6. [Non-Functional Requirements](Requirements Document#non-functional-requirements)
+4. [User Requirements](Requirements Document#user-requirements)
+5. [Specific Requirements](Requirements Document#functional-requirements)
+6. [Appendix](Requirements Document#appendix)
 
 # 1. Introduction
 
@@ -16,38 +16,38 @@
 
 # 2. Organization Requirements
 
-## 2.1 Minimum Viable Product (Semester Deliverable?)
+### 2.1 Minimum Viable Product (Semester Deliverable?)
 
-## 2.2 Future Vision
+### 2.2 Future Vision
 
 [Back to the top](Requirements Document#sections)
 
 # 3. General Description
 
-## 3.1 Product Perspective
+### 3.1 Product Perspective
 
-## 3.2 Summary of Functions
+### 3.2 Summary of Functions
 
-## 3.3 Assumptions & Dependencies
+### 3.3 Assumptions & Dependencies
 
 [Back to the top](Requirements Document#sections)
 
 # 4. User Requirements
 
-## 4.1 Target Audience
+### 4.1 Target Audience
 
-## 4.2 User Attributes
+### 4.2 User Attributes
 
-## 4.3 Use cases (User stories?)
+### 4.3 Use cases (User stories?)
 
 [Back to the top](Requirements Document#sections)
 
 # 5. Specific Requirements
 
-## 5.1 Functional Requirements
+### 5.1 Functional Requirements
 
-## 5.2 Non-Functional Requirements
+### 5.2 Non-Functional Requirements
 
-## 5.3 External Interface Requirements
+### 5.3 External Interface Requirements
 
 [Back to the top](Requirements Document#sections)

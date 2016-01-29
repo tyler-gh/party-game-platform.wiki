@@ -51,3 +51,11 @@
 ### 5.3 External Interface Requirements
 
 [Back to the top](Requirements Document#sections)
+
+# 6. Appendix
+
+### 6.1 Works Cited
+* IEEE Guide for Software Requirements Specifications," in IEEE Std 830-1984 , vol., no., pp.1-26, Feb. 10 1984
+doi: 10.1109/IEEESTD.1984.119205. URL: http://ieeexplore.ieee.org.erl.lib.byu.edu/stamp/stamp.jsp?tp=&arnumber=278253&isnumber=6883
+
+[Back to the top](Requirements Document#sections)

@@ -1,6 +1,6 @@
 * [[ Home ]]
-* [[ Team Members & Organization ]]
 * [[ Team Deliverables ]]
+* [[ Team Members & Organization ]]
 * [[ Project Background & Introduction ]]
 * [[ Games & Platform ]]
   * [[ Fibbage ]]

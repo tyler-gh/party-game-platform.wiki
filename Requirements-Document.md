@@ -30,13 +30,13 @@
 
 # Functional Requirements
 
-## Critical Features
+### Critical Features
 
 _Lay out the must haves for the MVP here_
 
-### Backend
+##### Backend
 
-### Frontend
+##### Frontend
 
 ### Optional Features
 
@@ -46,6 +46,10 @@ _Same thing for noncritical features_
 
 _If we actually complete this section, change the name to something better_
 
+[Back to the top](Requirements Document#sections)
+
 # Non-Functional Requirements
+
+[Back to the top](Requirements Document#sections)
 
 

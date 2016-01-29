@@ -9,6 +9,12 @@
 # 1. Introduction
 
 ### 1.1 Purpose
+ 
+The purpose behind this Requirements Document is provide a succinct specification of the Party Game Platform project, summary of expected features, desired user experience. It aims to provide the documentation to convey all necessary information for building and implementing the project to completion. 
+
+The intended audience is:
+* Developers who will be designing and implementing the project
+* Stakeholders who have a vest interested in the success of the project
 
 ### 1.2 Scope
 

@@ -1,33 +1,44 @@
 # Sections
-* [Project Overview](Requirements Document#overview)
-* [Organization Requirements](Requirements Document#organization-requirements)
-* [Use Cases](Requirements Document#use-cases)
-* [Functional Requirements](Requirements Document#functional-requirements)
-* [Non-Functional Requirements](Requirements Document#non-functional-requirements)
+1. [Introduction](Requirements Document#introduction)
+2. [Organization Requirements](Requirements Document#organization-requirements)
+3. [General Description](Requirements Document#general-description)
+4. [Use Cases](Requirements Document#use-cases)
+4. [Functional Requirements](Requirements Document#functional-requirements)
+5. [Non-Functional Requirements](Requirements Document#non-functional-requirements)
 
-# 1. Project Overview
+# 1. Introduction
 
 ### 1.1 Purpose
 
 ### 1.2 Scope
 
-### 1.3 General Description of Function
-
-### 1.4 Target Audience
-
-[Back to the top](Requirements Document#sections)
+### 1.3 Overview
 
 # 2. Organization Requirements
 
-### Minimum Viable Product (Semester Deliverable?)
+### 2.1 Minimum Viable Product (Semester Deliverable?)
 
-### Future Vision
+### 2.2 Future Vision
 
 [Back to the top](Requirements Document#sections)
 
-# User Requirements
+# 3. General Description
 
-### User Stories
+### 3.1 Product Perspective
+
+### 3.2 Summary of Functions
+
+### 3.3 Assumptions & Dependencies
+
+[Back to the top](Requirements Document#sections)
+
+# 4. User Requirements
+
+### 4.1 Target Audience
+
+### 4.2 User Attributes
+
+### 4.3 Use cases (User stories?)
 
 [Back to the top](Requirements Document#sections)
 

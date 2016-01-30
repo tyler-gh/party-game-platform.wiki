@@ -68,6 +68,6 @@ This project will result in a web application called the Party Game Platform. Th
 * IEEE guide for software requirements specifications (1984). doi:10.1109/IEEESTD.1984.119205
 
 ### 6.2 In-Text Citations
-[1.](#cite1) [U.S. Smartphone Use in 2015](http://www.pewinternet.org/2015/04/01/us-smartphone-use-in-2015/)
+###### 1. [U.S. Smartphone Use in 2015](http://www.pewinternet.org/2015/04/01/us-smartphone-use-in-2015/)
 
 [Back to the top](Requirements Document#sections)

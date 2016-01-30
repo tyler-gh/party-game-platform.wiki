@@ -210,7 +210,7 @@ The following features are separated into function and nonfunctional, as describ
 
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
-|:large_blue_circle:|5.1.2.1.1|_Replace me_|
+|:large_blue_circle:|5.1.2.1.1| Maintain a publicly accessible endpoint from a URL that serves the platform to any received requests
 
 ##### 5.1.2.2 Platform as a service
 

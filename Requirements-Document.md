@@ -210,18 +210,14 @@ The following features are separated into function and nonfunctional, as describ
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
 |:large_blue_circle:|5.1.2.1.1| Maintain a publicly accessible endpoint from a URL that serves the platform to any received requests
-|:large_blue_circle:|5.1.2.1.2| Implements a defined API that enables the front-end to query for necessary information pertaining to the game list, game lobbies, and playing the hosted games
+|:large_blue_circle:|5.1.2.1.2| Allow clients to query for all available games to be played
+|:large_blue_circle:|5.1.2.1.3| Allow clients to query for information and resources pertaining to a specific game
+|:large_blue_circle:|5.1.2.1.4| Allow clients to create a game round with a specific game
 
-##### 5.1.2.2 Platform as a service
-
+##### 5.1.2.2 Hosting games
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
 |:large_blue_circle:|5.1.2.2.1|_Replace me_|
-
-##### 5.1.2.3 Hosting games
-| Priority | Identifier | Requirement Description | 
-|:--------:|:-----------|:------------------------|
-|:large_blue_circle:|5.1.2.3.1|_Replace me_|
 
 ### 5.2 Non-Functional Requirements
 

@@ -231,13 +231,17 @@ The following features are separated into function and nonfunctional, as describ
 
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
-|:large_blue_circle:|5.2.1.1.1| 
+|:large_blue_circle:|5.2.1.1.1| Ensure the loading time of any given game screen is less than 2 seconds
+|:large_blue_circle:|5.2.1.1.2| Allow any game to be created and be in a waiting room within 30 seconds
+|:large_blue_circle:|5.2.1.1.3| Have all screens within the product to be responsive to device display width
 
 ##### 5.2.1.2 Back-end
 
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
-|:large_blue_circle:|5.2.1.2.1|_Replace me_|
+|:large_blue_circle:|5.2.1.2.1| Max response times of less than 500 ms, even under substantial load
+|:large_blue_circle:|5.2.1.2.2| Average response times of less than 250 ms, even under substantial load
+|:large_blue_circle:|5.2.1.2.3| In the event of server failure or error, enable the saving of the server state to disk, allowing for the continuation of active games upon reset
 
 #### 5.2.2 Security Requirements
 
@@ -245,13 +249,17 @@ The following features are separated into function and nonfunctional, as describ
 
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
-|:large_blue_circle:|5.2.2.1.1|_Replace me_|
+|:large_blue_circle:|5.2.2.1.1| Ensure the all inputs are secure against any form of injection attacks
+|:large_blue_circle:|5.2.2.1.2| Ensure that no data is leaked between clients within a game party
+|:large_blue_circle:|5.2.2.1.3| Ensure that no data is leaked between game parties on the same server
+|:large_blue_circle:|5.2.2.1.4| Synchronize actions across clients within a party to prevent cheating or general malfeasance
 
 ##### 5.2.2.2 Back-end
 
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
-|:large_blue_circle:|5.2.2.2.1|_Replace me_|
+|:large_blue_circle:|5.2.2.2.1| Ensure that the API does not leak any user information given
+|:large_blue_circle:|5.2.2.2.2| Maintain a secure connection between the application server and the back-end data store
 
 [Back to the top](Requirements Document#sections)
 

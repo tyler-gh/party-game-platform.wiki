@@ -12,7 +12,7 @@
  
 The purpose behind this Requirements Document is provide a succinct specification of the Party Game Platform project, summary of expected features, desired user experience. It aims to provide the documentation to convey all necessary information for building and implementing the project to completion. 
 
-The intended audience is:
+The intended audience for this document is:
 * Developers who will be designing and implementing the project
 * Stakeholders who have a vest interested in the success of the project
 
@@ -43,6 +43,7 @@ The Minimum Viable Product (MVP) will consist of a working version of the server
   * Allow a user to create a game
   * Allow other users to join a created game
   * Allow for a group of users to play completely through a game together
+  * Be intuitive enough for most individuals to know how to play within 15 seconds
 
 ### 2.2 Future Vision
 
@@ -78,9 +79,14 @@ The third assumption made is that a server capable of running Scala, serving Rea
 
 ### 4.1 Target Audience
 
-The target audience for the 
+The target audience for this platform are individuals of any gender or nationality who are older than 13 years of age and own or can access a mobile device with Internet access. The ideal situation is at informal social gatherings where groups of individuals wish to play a social game as a means of entertainment. One aim of the platform is to not restrict its use to only persons with medium to high levels of technical knowledge. By using common technologies that most American adults and teenagers are familiar with, the product is designed to be welcoming to individuals with any amount of technical or gaming experience. By focusing on the content provided via the game rather than the mechanics of the game itself, persons with no prior experience with the platform should be able to intuitively understand how to play with 15 seconds.
 
 ### 4.2 User Attributes
+
+The following list describes potential attributes of users that may need to be taken into account for designing the product:
+* Have access to a mobile device with access to the Internet
+* Have enough understanding to access a website with said device
+* Understand the mechanics of enter text into simple input fields and pressing buttons within a webpage
 
 ### 4.3 Use cases (User stories?)
 

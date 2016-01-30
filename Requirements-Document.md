@@ -20,7 +20,11 @@ The intended audience is:
 
 This project will result in a web application called the Party Game Platform. The application will provide a web accessible platform for playing games designed for a casual setting that are interacted with via mobile devices. By utilizing a common device that a most Americans have access to, the platform can provide accessible, easily used entertainment in a variety of locations and scenarios [2].
 
+While it may be used across multiple locations, the intended use of the application is with multiple individuals playing in the same location to allow for a social element of entertainment. 
+
 ### 1.3 Overview
+
+The remainder of this document is split into sections that detail various aspects of the project. The Organization Requirements outline the aims of the development group in regards to the project. The General Description provides a high level description of the factors that affect the product. The User Requirements outlines the product from a user's perspective. The Specific Requirements layout the functional and nonfunctional requirements for the product in detail. Finally, the Appendix contains supplementary information needed for this document.
 
 [Back to the top](Requirements Document#sections)
 

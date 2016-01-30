@@ -117,13 +117,25 @@ The following features are separated into function and nonfunctional, as describ
 |:large_blue_circle:|5.1.1.1.3| Clicking the icon or name of any shown game will lead to a screen allowing a new game to be created or to join an existing game.
 |:large_blue_circle:|5.1.1.1.4| Allow the user to back or cancel out of a selected game screen back into the game selection screen
 |:large_blue_circle:|5.1.1.1.5| In the selected game screen, allow a user to create a new game or to join a new game
-|:large_blue_circle:|5.1.1.1.6| 
 
-##### 5.1.1.2 Playing a game
+##### 5.1.1.2 Creating and joining a game
+
+|:large_blue_circle:|5.1.1.2.1| When the option to create a game is selected, proceed to show a waiting room screen
+|:large_blue_circle:|5.1.1.2.2| The waiting screen will show 4-8 alphanumeric characters that function as the game code
+
+##### 5.1.1.3 Playing a game
 
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
-|:large_blue_circle:|5.1.1.2.1|_Replace me_|
+|:large_blue_circle:|5.1.1.3.1|_Replace me_|
+
+##### 5.1.1.4 Uploading third-party games
+
+| Priority | Identifier | Requirement Description | 
+|:--------:|:-----------|:------------------------|
+| :black_circle: |5.1.1.4.1| Provide a portal to allow other developers to upload games (see [5.1.2.2](Requirements-Document#5122-platform-as-a-service))|
+| :red_circle: |5.1.1.4.2| Provide a listing of other third-party games |
+
 
 #### 5.1.2 Back-end
 

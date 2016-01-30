@@ -126,7 +126,11 @@ The following features are separated into function and nonfunctional, as describ
 |:large_blue_circle:|5.1.1.2.4| The waiting screen will show an input that will allow a user to leave the current game
 |:large_blue_circle:|5.1.1.2.5| The waiting screen will show an input that will allow a user to indicate that all players have joined which will start the game with the current party
 |:large_blue_circle:|5.1.1.2.6| When the option to join a game is selected, the user will be shown a join game screen
-|:large_blue_circle:|5.1.1.2.7| In the join game 
+|:large_blue_circle:|5.1.1.2.7| In the join game screen, a user will be given an input to enter a game code, which determines which game to join
+|:large_blue_circle:|5.1.1.2.8| In the event that a game code is not valid, notify the user and remain at the join game screen
+|:large_blue_circle:|5.1.1.2.9| If an inputted game code is valid, proceed to allow the user to input a username and to select a color. Do not permit the user to proceed until both inputs are satisfied
+|:large_blue_circle:|5.1.1.2.10| When allowing a user to select a color, disable any colors that have already been selected by other users in this game
+|:large_blue_circle:|5.1.1.2.11| After a user has selected a username and color, allow the user to indicate completion and show the previously mentioned waiting room screen
 
 ##### 5.1.1.3 Playing a game
 

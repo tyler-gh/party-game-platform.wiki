@@ -5,11 +5,11 @@ The aim of this project is to provide an awesome party game experience that is n
 The pages listed below describe the various aspects of our team, the project, and our plans for the future.
 
 ## Wiki Pages
-* [Team Deliverables](Team Deliverables)
-* [Team Members & Organization](Team Members & Organization)
-* [Project Background & Introduction](Project Background & Introduction)
-* [Games & Platform](Games & Platform)
+* [[ Team Deliverables ]]
+  * [[Team Members & Organization]]
+  * [[ Requirements Document ]]
+* [[ Project Background & Introduction ]]
+* [[ Games & Platform ]]
   * [[ Fibbage ]]
   * [[ Liar's Dice ]]
   * [[ Mafia ]]
-* [[ Requirements Document ]]

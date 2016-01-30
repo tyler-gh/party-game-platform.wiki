@@ -122,6 +122,11 @@ The following features are separated into function and nonfunctional, as describ
 
 |:large_blue_circle:|5.1.1.2.1| When the option to create a game is selected, proceed to show a waiting room screen
 |:large_blue_circle:|5.1.1.2.2| The waiting screen will show 4-8 alphanumeric characters that function as the game code
+|:large_blue_circle:|5.1.1.2.3| The waiting screen will show the usernames and colors of every player who has joined the game and will update to remove any players that leave or disconnect from the game
+|:large_blue_circle:|5.1.1.2.4| The waiting screen will show an input that will allow a user to leave the current game
+|:large_blue_circle:|5.1.1.2.5| The waiting screen will show an input that will allow a user to indicate that all players have joined which will start the game with the current party
+|:large_blue_circle:|5.1.1.2.6| When the option to join a game is selected, the user will be shown a join game screen
+|:large_blue_circle:|5.1.1.2.7| In the join game 
 
 ##### 5.1.1.3 Playing a game
 

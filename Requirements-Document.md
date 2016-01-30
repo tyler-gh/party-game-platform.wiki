@@ -151,16 +151,17 @@ The following features are separated into function and nonfunctional, as describ
 |:large_blue_circle:|5.1.1.3.7| When a game is completed, the player devices should be shown an option to either end the game or to restart the selected game with the current party
 |:large_blue_circle:|5.1.1.3.8| If the option to close a completed game is selected, all devices should be directed back to the game list screen detailed in 5.1.1.1.2
 |:large_blue_circle:|5.1.1.3.9| If the option to restart a completed game is selected, all devices should be set to restart the game as described in 5.1.1.2.14 and 5.1.1.3.1
-| :large_orange_diamond: | 5.1.1.3.10 | Allow the main display device to close or restart the current game
+| :black_circle: | 5.1.1.3.10 | Allow the main display device to close or restart the current game
 | :red_circle: | 5.1.1.3.11 | Allow players that are not part of the original game party to join the game in a spectator mode
 
 ##### 5.1.1.4 Uploading third-party games
 
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
-| :black_circle: |5.1.1.4.1| Provide a portal to allow other developers to upload games (see [5.1.2.2](Requirements-Document#5122-platform-as-a-service))|
-| :red_circle: |5.1.1.4.2| Provide a listing of other third-party games |
-
+| :black_circle: |5.1.1.4.1| Provide a portal to allow other developers to upload games (see [5.1.2.2](Requirements-Document#5122-platform-as-a-service))
+| :black_circle: |5.1.1.4.2| Provide documentation outlining the API for developing a valid game that is supported by the server 
+| :black_circle: |5.1.1.4.3| Enable moderation of games to prevent obscene games on the platform 
+| :red_circle: |5.1.1.4.4| Provide a listing of other third-party games 
 
 #### 5.1.2 Back-end
 

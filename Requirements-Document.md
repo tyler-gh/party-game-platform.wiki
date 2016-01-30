@@ -120,6 +120,8 @@ The following features are separated into function and nonfunctional, as describ
 
 ##### 5.1.1.2 Creating and joining a game
 
+| Priority | Identifier | Requirement Description | 
+|:--------:|:-----------|:------------------------|
 |:large_blue_circle:|5.1.1.2.1| When the option to create a game is selected, proceed to show a waiting room screen
 |:large_blue_circle:|5.1.1.2.2| The waiting screen will show 4-8 alphanumeric characters that function as the game code
 |:large_blue_circle:|5.1.1.2.3| The waiting screen will show the usernames and colors of every player who has joined the game and will update to remove any players that leave or disconnect from the game
@@ -131,6 +133,10 @@ The following features are separated into function and nonfunctional, as describ
 |:large_blue_circle:|5.1.1.2.9| If an inputted game code is valid, proceed to allow the user to input a username and to select a color. Do not permit the user to proceed until both inputs are satisfied
 |:large_blue_circle:|5.1.1.2.10| When allowing a user to select a color, disable any colors that have already been selected by other users in this game
 |:large_blue_circle:|5.1.1.2.11| After a user has selected a username and color, allow the user to indicate completion and show the previously mentioned waiting room screen
+|:large_blue_circle:|5.1.1.2.12| When any user in the waiting room selects to start the game, show a timer of 5 seconds in order to allow any user to cancel the start
+|:large_blue_circle:|5.1.1.2.13| If the start timer of the waiting room is canceled, simply continue to show the waiting room as stated in requirements 5.1.1.2.2-5
+|:large_blue_circle:|5.1.1.2.14| If the start timer completes without cancellation, proceed to load the game for all players
+| :black_circle: |5.1.1.2.15| Allow the device responsible for creating the game to have the option of also functioning as a controllable device
 
 ##### 5.1.1.3 Playing a game
 

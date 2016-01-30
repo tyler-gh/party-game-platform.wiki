@@ -18,7 +18,7 @@ The intended audience is:
 
 ### 1.2 Scope
 
-This project will result in a web application called the Party Game Platform. The application will provide a web accessible platform for playing games designed for a casual setting that are interacted with via mobile devices. By utilizing a common device that a most Americans have access to, the platform can provide accessible, easily used entertainment in a variety of locations and scenarios [2].
+This project will result in a web application called the Party Game Platform. The application will provide a web accessible platform for playing games designed for a casual setting that are interacted with via mobile devices. By utilizing a common device that a most Americans have access to, the platform can provide accessible, easily used entertainment in a variety of locations and scenarios. [2]
 
 While it may be used across multiple locations, the intended use of the application is with multiple individuals playing in the same location to allow for a social element of entertainment. 
 
@@ -46,7 +46,11 @@ The Minimum Viable Product (MVP) will consist of a working version of the server
 
 ### 2.2 Future Vision
 
+Pending the successful completion of a Minimum Viable Product to serve as a prototype and demonstration platform, this product can be continued in a couple of ways:
+1. The product remains open-sourced to allow anyone else to continue development on the platform for personal and/or commercial use. 
+2. The product continues to be developed and improved for a production environment. It can then be hosted for the general public to utilize at their discretion and for their entertainment. The product could be sold in sessions or in a subscription model to pay for the hosting costs and future development work. An alternative is to setup a donation fund while allowing games to be played at no cost.
 
+The determination of which of these paths, if any, is taken will need to be determined by the parent organization as the Minimum Viable Product reaches completion. Other issues that will need to be resolved at that time will include the license under which the software is released as well as equity / ownership of the product if it becomes commercially viable.
 
 [Back to the top](Requirements Document#sections)
 
@@ -54,15 +58,27 @@ The Minimum Viable Product (MVP) will consist of a working version of the server
 
 ### 3.1 Product Perspective
 
+As a whole, the project will result in a standalone web application without any external dependencies for it's complete functionality. 
+
 ### 3.2 Summary of Functions
 
+The web application will be publicly reachable from a hosted location with any Internet capable device. It will permit parties of people to join created games and interact with them via the previously mentioned Internet devices. Through the interactions, the games will be played and will provide social entertainment in an accessible and easily used manner. If the event that more than one game is developed for the platform, the users will have the option to select from a list of games and choose one to play together. 
+
 ### 3.3 Assumptions & Dependencies
+
+The first fundamental assumption of this platform is that the users will each have a device capable of loading a website designed with the ReactJS framework. [4] Research has shown that a large majority of Americans own some form of mobile computing device, so the development organization feels that this it is an acceptably safe to make the assumption that enough devices will be present at a normal social gathering to play a game. [2] [5]
+
+The second fundamental assumption this project makes is that the users will have access to a publicly available server hosting the platform, either through private cellular data plans or wifi internet access. Research from the Pew Research Center indicates that 80% of Americans have internet access either through a home broadband connection (67%) or through a smart phone (13%). [6] Again, the team feels comfortable that internet access is prevalent for a large portion of Americans to have access to the project.
+
+The third assumption made is that a server capable of running Scala, serving ReactJS, and handling internet requests will be available to host the platform and respond to requests made to the service.
 
 [Back to the top](Requirements Document#sections)
 
 # 4. User Requirements
 
 ### 4.1 Target Audience
+
+The target audience for the 
 
 ### 4.2 User Attributes
 
@@ -82,9 +98,12 @@ The Minimum Viable Product (MVP) will consist of a working version of the server
 
 # 6. Appendix
 
-### 6.1 Works Cited
+### 6.1 References
 1. IEEE guide for software requirements specifications (1984). doi:10.1109/IEEESTD.1984.119205
 2. [U.S. Smartphone Use in 2015](http://www.pewinternet.org/2015/04/01/us-smartphone-use-in-2015/)
 3. [ECMAScript 5 Compatibility Table](http://kangax.github.io/compat-table/es5/)
+4. [ReactJS](https://facebook.github.io/react/index.html)
+5. [The Demographics of Device Ownership](http://www.pewinternet.org/2015/10/29/the-demographics-of-device-ownership/)
+6. [Home Broadband 2015](http://www.pewinternet.org/2015/12/21/home-broadband-2015/)
 
 [Back to the top](Requirements Document#sections)

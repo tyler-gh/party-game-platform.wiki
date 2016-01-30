@@ -90,9 +90,9 @@ The following list describes potential attributes of users that may need to be t
 
 ### 4.3 User stories
 
-Players
+#### 4.3.1 Players
 
-Setup
+##### 4.3.1.1 Setup a game
 * S1. Players can search through playable game types
 * S2. Players can create a chosen games that are joinable through a web browser
   * S2a. Created games will have a game code that can be used to join the game
@@ -104,13 +104,13 @@ Setup
 * S6.Players who have joined a game can start the game
   * S6a.This can only happen if all players who have joined the game have picked their name and their color AND all the minimum numbers of players have joined the game
 
-Game Play
+##### 4.3.1.2 Game Play
 * G1. Players should only have relevant information to them on their individual screens.
-	G1a. Private information of users should not be displayed any other screen than the owner
+  * G1a. Private information of users should not be displayed any other screen than the owner
 * G2. The Main Screen should have public relevant information for all the players.
 * G3. Players should be able to perform public actions which should be broadcast to all other players
-* G4. Players should be able to perform private actions which should only be broadcast to the intended receivers. (Did we want this?)
-G4a. The private action will still be included in the list of actions broadcast to all player, but the data will be blank to everyone except the intended receiver and sender.
+* G4. Players should be able to perform private actions which should only be broadcast to the intended receivers. **(Did we want this?)**
+  * G4a. The private action will still be included in the list of actions broadcast to all player, but the data will be blank to everyone except the intended receiver and sender.
 * G5. The game should be able to end and close the room with the associated room code.
 * G6. Players should be able to resync all actions when they reconnect to a game
   * G6a. Cookies will give the credentials needed to rejoin a game as a particular user.
@@ -121,14 +121,19 @@ G4a. The private action will still be included in the list of actions broadcast 
     * G7a2. Game has logic for when a player leaves 
       * Example Pirates Dice: all players dice are removed from play
     * G7a3. Game has logic for an AI player to take over
-* G8. The game should be able to continue without any user interaction
-  * (i.e. has default actions and a game timer)
+* G8. The game should be able to continue without any user interaction (i.e. has default actions and a game timer)
 
-Developers
+#### 4.3.2 Developers
+
+##### 4.3.2.1 Designing and developing a game
 * D1. Developers should be able to design a game compatible with the server without any modifications to the server.
 * D2. Developers should have design requirements needed for a compatible game with the server
-* D3. Developers should have an accessible way to upload a compatible game
+* D3. Developers should be have proper documentation on any necessary dependencies for creating a game as well as best practices
 
+##### 4.3.2.2 Uploading a game
+* U1. Developers should have an accessible way to upload a compatible game
+* U2. Developers should have a way to report other games as being obscene or otherwise inappropriate
+* U3. Developers should have process to submit a game for verification or inspection to prevent malware or damaging software to be uploaded as a game
 
 [Back to the top](Requirements Document#sections)
 

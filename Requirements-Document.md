@@ -142,7 +142,17 @@ The following features are separated into function and nonfunctional, as describ
 
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
-|:large_blue_circle:|5.1.1.3.1|_Replace me_|
+|:large_blue_circle:|5.1.1.3.1| According to the logic of the game started, allow a party of players to proceed through the game together until completion 
+|:large_blue_circle:|5.1.1.3.2| In the event that a player disconnects, allow them to rejoin using the game code that was previously entered for this particular game
+|:large_blue_circle:|5.1.1.3.3| If a player disconnects, the game should allow for continuing without a player
+|:large_blue_circle:|5.1.1.3.4| The game should continue to show the game code in a non-obtrusive manner so as to allow disconnected players to see it
+|:large_blue_circle:|5.1.1.3.5| The device that created the game should show general information at the individual game developer's discretion
+|:large_blue_circle:|5.1.1.3.6| Player devices should show enough information to be able to play the game even without a main display device
+|:large_blue_circle:|5.1.1.3.7| When a game is completed, the player devices should be shown an option to either end the game or to restart the selected game with the current party
+|:large_blue_circle:|5.1.1.3.8| If the option to close a completed game is selected, all devices should be directed back to the game list screen detailed in 5.1.1.1.2
+|:large_blue_circle:|5.1.1.3.9| If the option to restart a completed game is selected, all devices should be set to restart the game as described in 5.1.1.2.14 and 5.1.1.3.1
+| :large_orange_diamond: | 5.1.1.3.10 | Allow the main display device to close or restart the current game
+| :red_circle: | 5.1.1.3.11 | Allow players that are not part of the original game party to join the game in a spectator mode
 
 ##### 5.1.1.4 Uploading third-party games
 

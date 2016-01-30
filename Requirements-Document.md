@@ -96,6 +96,10 @@ The following list describes potential attributes of users that may need to be t
 
 ### 5.1 Functional Requirements
 
+#### 5.1.1 Frontend Requirements
+
+#### 5.1.2 Backend Requirements
+
 ### 5.2 Non-Functional Requirements
 
 ### 5.3 External Interface Requirements

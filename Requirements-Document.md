@@ -172,7 +172,7 @@ The following features are separated into function and nonfunctional, as describ
 |:large_blue_circle:|5.1.1.2.7| In the join game screen, a user will be given an input to enter a game code, which determines which game to join
 |:large_blue_circle:|5.1.1.2.8| In the event that a game code is not valid, notify the user and remain at the join game screen
 |:large_blue_circle:|5.1.1.2.9| If an inputted game code is valid, proceed to allow the user to input a username and to select a color. Do not permit the user to proceed until both inputs are satisfied
-|:large_blue_circle:|5.1.1.2.10| When allowing a user to select a color, disable any colors that have already been selected by other users in this game
+|:large_blue_circle:|5.1.1.2.10| If a user tries to join with a username which has already been taken, the user is notified, and must enter an alternative username to join
 |:large_blue_circle:|5.1.1.2.11| After a user has selected a username and color, allow the user to indicate completion and show the previously mentioned waiting room screen
 |:large_blue_circle:|5.1.1.2.12| When any user in the waiting room selects to start the game, show a timer of 5 seconds in order to allow any user to cancel the start
 |:large_blue_circle:|5.1.1.2.13| If the start timer of the waiting room is canceled, simply continue to show the waiting room as stated in requirements 5.1.1.2.2-5

@@ -90,19 +90,23 @@ The following list describes potential attributes of users that may need to be t
 
 ### 4.3 User stories
 
+This section provides some common potential users that could interact with the product. For each type of user, a scenario is given, and an ideal flow through the product is given. This allows for any reader of this document to gain a perspective for the purpose of the following requirements and what they are being used for.
+
 #### 4.3.1 Players
+
+These users may have little to no technical experience, aside from general web browsing on their personal device.
 
 ##### 4.3.1.1 Setup a game
 * S1. Players can search through playable game types
-* S2. Players can create a chosen games that are joinable through a web browser
+* S2. Players can create a chosen games that are join-able through a web browser
   * S2a. Created games will have a game code that can be used to join the game
 * S3. Players can join games with through a web browser and a game code
   * S3a. Players will be denied entry if the max number of players for a game has already been reached
-  * S3b. Or players will be entered in as spectators (Do we want this?)
-* S4.Players joining a game can choose their color and name
-* S5.Players cannot choose a username that has already been chosen (Maybe?)
-* S6.Players who have joined a game can start the game
-  * S6a.This can only happen if all players who have joined the game have picked their name and their color AND all the minimum numbers of players have joined the game
+  * S3b. Or players will be entered in as spectators **(Do we want this?)**
+* S4. Players joining a game can choose their color and name
+* S5. Players cannot choose a username that has already been chosen **(Maybe?)**
+* S6. Players who have joined a game can start the game
+  * S6a. This can only happen if all players who have joined the game have picked their name and their color **AND** all the minimum numbers of players have joined the game
 
 ##### 4.3.1.2 Game Play
 * G1. Players should only have relevant information to them on their individual screens.
@@ -112,10 +116,10 @@ The following list describes potential attributes of users that may need to be t
 * G4. Players should be able to perform private actions which should only be broadcast to the intended receivers. **(Did we want this?)**
   * G4a. The private action will still be included in the list of actions broadcast to all player, but the data will be blank to everyone except the intended receiver and sender.
 * G5. The game should be able to end and close the room with the associated room code.
-* G6. Players should be able to resync all actions when they reconnect to a game
+* G6. Players should be able to re-sync all actions when they reconnect to a game
   * G6a. Cookies will give the credentials needed to rejoin a game as a particular user.
   * G6b. Games will need to processes past actions to update the games state.
-* G7. Player should have the ability to quit a game early (Maybe?)
+* G7. Player should have the ability to quit a game early **(Maybe?)**
   * G7a. This would mean the game will ether need 1 of 3 things
     * G7a1. Game will end if a player leaves
     * G7a2. Game has logic for when a player leaves 
@@ -123,7 +127,9 @@ The following list describes potential attributes of users that may need to be t
     * G7a3. Game has logic for an AI player to take over
 * G8. The game should be able to continue without any user interaction (i.e. has default actions and a game timer)
 
-#### 4.3.2 Developers
+#### 4.3.2 Game Developers
+
+These users are far more technically advanced, and will use a Game Design Specification to create third party games that could then be uploaded onto the platform for others to play.
 
 ##### 4.3.2.1 Designing and developing a game
 * D1. Developers should be able to design a game compatible with the server without any modifications to the server.

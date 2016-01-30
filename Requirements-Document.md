@@ -99,18 +99,25 @@ This section will encompass the detailed requirements that describe what is need
 | Symbol | Meaning |
 |:------:|:--------|
 |:large_blue_circle:| Critical feature |
-|:large_orange_diamond:| Priority feature|
-|:red_circle:| Optional feature |
+|::black_circle::| Priority feature|
+|:red_circle:| Optional feature | 
 
-
+The following features are separated into function and nonfunctional, as described above, then segregated into their technical domains, followed by a final division into feature summaries. The tasks are ordered first by priority as indicated by the previously mentioned symbols and then by logical order of appearance or use within the product.
 
 ### 5.1 Functional Requirements
 
 #### 5.1.1 Frontend Requirements
 
 ##### 5.1.1.1 Accessing the service
-- [x] 5.1.1.1.1 Given the URL of the service, be able to load it in a web browser
-- [ ] 5.1.1.1.2 Upon accessing the service, be presented with a list of possible games to play
+| | | |
+|-|-|-|
+|:large_blue_circle:|5.1.1.1.1|Given the URL of the service, be able to load it in a web browser|
+
+
+##### 5.1.1.1 Accessing the service
+
+* 5.1.1.1.1 Given the URL of the service, be able to load it in a web browser
+* 5.1.1.1.2 Upon accessing the service, be presented with a list of possible games to play
 * 5.1.1.1.3 Clicking the icon or name of any shown game will lead to a screen allowing a new game to be created or to join an existing game.
 * 5.1.1.1.4 Allow the user to back or cancel out of a selected game screen back into the game selection screen
 * 5.1.1.1.5 In the selected game screen, allow a user to create a new game or to join a new game

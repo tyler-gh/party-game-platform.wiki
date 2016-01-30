@@ -65,6 +65,7 @@ This project will result in a web application called the Party Game Platform. Th
 # 6. Appendix
 
 ### 6.1 Works Cited
-* IEEE guide for software requirements specifications (1984). doi:10.1109/IEEESTD.1984.119205
+1. IEEE guide for software requirements specifications (1984). doi:10.1109/IEEESTD.1984.119205
+2. [U.S. Smartphone Use in 2015](http://www.pewinternet.org/2015/04/01/us-smartphone-use-in-2015/)
 
 [Back to the top](Requirements Document#sections)

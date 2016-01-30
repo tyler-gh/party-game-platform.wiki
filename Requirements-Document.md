@@ -211,6 +211,7 @@ The following features are separated into function and nonfunctional, as describ
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
 |:large_blue_circle:|5.1.2.1.1| Maintain a publicly accessible endpoint from a URL that serves the platform to any received requests
+|:large_blue_circle:|5.1.2.1.2| Implements a defined API that enables the front-end to query for necessary information pertaining to the game list, game lobbies, and playing the hosted games
 
 ##### 5.1.2.2 Platform as a service
 

@@ -32,7 +32,21 @@ The remainder of this document is split into sections that detail various aspect
 
 ### 2.1 Minimum Viable Product (Semester Deliverable?)
 
+The Minimum Viable Product (MVP) will consist of a working version of the server platform as well as one functioning game. To provide further expectations for our MVP, each of those components will have the following requirements:
+* Server Platform
+  * Be accessible from a public URL or IP address
+  * Accept connections from any device with a modern Web browser
+    * Modern browser, meaning capable of handling HTML5, CSS3, and ES5 [3]
+  * Host a working game
+* Functioning Game
+  * Allow a user to connect to the platform
+  * Allow a user to create a game
+  * Allow other users to join a created game
+  * Allow for a group of users to play completely through a game together
+
 ### 2.2 Future Vision
+
+
 
 [Back to the top](Requirements Document#sections)
 
@@ -71,5 +85,6 @@ The remainder of this document is split into sections that detail various aspect
 ### 6.1 Works Cited
 1. IEEE guide for software requirements specifications (1984). doi:10.1109/IEEESTD.1984.119205
 2. [U.S. Smartphone Use in 2015](http://www.pewinternet.org/2015/04/01/us-smartphone-use-in-2015/)
+3. [ECMAScript 5 Compatibility Table](http://kangax.github.io/compat-table/es5/)
 
 [Back to the top](Requirements Document#sections)

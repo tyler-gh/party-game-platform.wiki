@@ -212,12 +212,16 @@ The following features are separated into function and nonfunctional, as describ
 |:large_blue_circle:|5.1.2.1.1| Maintain a publicly accessible endpoint from a URL that serves the platform to any received requests
 |:large_blue_circle:|5.1.2.1.2| Allow clients to query for all available games to be played
 |:large_blue_circle:|5.1.2.1.3| Allow clients to query for information and resources pertaining to a specific game
-|:large_blue_circle:|5.1.2.1.4| Allow clients to create a game round with a specific game
+|:large_blue_circle:|5.1.2.1.4| Allow clients to create a game round with a specific game, and designating this client as the master client for a game round
+|:large_blue_circle:|5.1.2.1.5| Allow clients to join a game using a supplied game code. This will have the client join a game party
 
 ##### 5.1.2.2 Hosting games
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
-|:large_blue_circle:|5.1.2.2.1|_Replace me_|
+|:large_blue_circle:|5.1.2.1.1| Relay information from a master client to other clients as indicated by the master client
+|:large_blue_circle:|5.1.2.1.2| As directed by a master client, or if a game becomes inactive, terminate a game round or restart one
+| :large_blue_circle: | 5.1.2.1.3 | As indicated by the master client, track the actions of a game round and store the actions until the game round ceases to exist or is restarted
+| :large_blue_circle: | 5.1.2.1.4 | Upon request, return the actions of a game round in order to facilitate a synchronization of clients that become disconnected or are out of sync
 
 ### 5.2 Non-Functional Requirements
 
@@ -227,7 +231,7 @@ The following features are separated into function and nonfunctional, as describ
 
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
-|:large_blue_circle:|5.2.1.1.1|_Replace me_|
+|:large_blue_circle:|5.2.1.1.1| 
 
 ##### 5.2.1.2 Back-end
 

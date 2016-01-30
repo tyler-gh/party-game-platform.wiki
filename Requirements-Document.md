@@ -18,7 +18,7 @@ The intended audience is:
 
 ### 1.2 Scope
 
-This project will result in a web application called the Party Game Platform. The application will provide a web accessible platform for playing games designed for a casual setting that are interacted with via mobile devices. By utilizing a common device that a most Americans have access to, the platform can provide accessible, easily used entertainment in a variety of locations and scenarios [\[1\]](Requirements Document#1-us-smartphone-use-in-2015).
+This project will result in a web application called the Party Game Platform. The application will provide a web accessible platform for playing games designed for a casual setting that are interacted with via mobile devices. By utilizing a common device that a most Americans have access to, the platform can provide accessible, easily used entertainment in a variety of locations and scenarios 
 
 ### 1.3 Overview
 
@@ -68,6 +68,5 @@ This project will result in a web application called the Party Game Platform. Th
 * IEEE guide for software requirements specifications (1984). doi:10.1109/IEEESTD.1984.119205
 
 ### 6.2 In-Text Citations
-###### 1. [U.S. Smartphone Use in 2015](http://www.pewinternet.org/2015/04/01/us-smartphone-use-in-2015/)
 
 [Back to the top](Requirements Document#sections)

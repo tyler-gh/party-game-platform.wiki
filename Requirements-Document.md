@@ -10,7 +10,7 @@
 
 ### 1.1 Purpose
  
-The purpose behind this Requirements Document is provide a succinct specification of the Party Game Platform project, summary of expected features, desired user experience. It aims to provide the documentation to convey all necessary information for building and implementing the project to completion. 
+The purpose behind this Requirements Document is provide a succinct specification of the Party Game Platform project, summary of expected features, desired user experience. It aims to provide the documentation to convey all necessary information for building and implementing the project to completion. Many parts of this document, particularly the section headings and overall layout, are based on the concepts and specifications given in the IEEE guide for software requirements specifications. [1]
 
 The intended audience for this document is:
 * Developers who will be designing and implementing the project
@@ -30,7 +30,7 @@ The remainder of this document is split into sections that detail various aspect
 
 # 2. Organization Requirements
 
-### 2.1 Minimum Viable Product (Semester Deliverable?)
+### 2.1 Minimum Viable Product
 
 The Minimum Viable Product (MVP) will consist of a working version of the server platform as well as one functioning game. To provide further expectations for our MVP, each of those components will have the following requirements:
 * Server Platform
@@ -150,8 +150,8 @@ This section will encompass the detailed requirements that describe what is need
 | Symbol | Meaning |
 |:------:|:--------|
 |:large_blue_circle:| Critical feature |
-|:black_circle: :white_circle: | Priority feature|
-|:red_circle: :large_orange_diamond: :green_heart: | Optional feature | 
+|:black_circle:| Priority feature|
+|:red_circle:| Optional feature | 
 
 The following features are separated into function and nonfunctional, as described above, then segregated into their technical domains, followed by a final division into feature summaries. The tasks are ordered first by priority as indicated by the previously mentioned symbols and then by logical order of appearance or use within the product.
 

@@ -100,10 +100,9 @@ Setup
   * S3a. Players will be denied entry if the max number of players for a game has already been reached
   * S3b. Or players will be entered in as spectators (Do we want this?)
 * S4.Players joining a game can choose their color and name
-* S5.Players cannot choose a color that has already been chosen (Maybe?)
-* S6.Players cannot choose a username that has already been chosen (Maybe?)
-* S7.Players who have joined a game can start the game
-  * S7a.This can only happen if all players who have joined the game have picked their name and their color AND all the minimum numbers of players have joined the game
+* S5.Players cannot choose a username that has already been chosen (Maybe?)
+* S6.Players who have joined a game can start the game
+  * S6a.This can only happen if all players who have joined the game have picked their name and their color AND all the minimum numbers of players have joined the game
 
 Game Play
 * G1. Players should only have relevant information to them on their individual screens.

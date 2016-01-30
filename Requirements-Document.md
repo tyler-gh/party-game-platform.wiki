@@ -106,7 +106,7 @@ The following features are separated into function and nonfunctional, as describ
 
 ### 5.1 Functional Requirements
 
-#### 5.1.1 Frontend Requirements
+#### 5.1.1 Front-end
 
 ##### 5.1.1.1 Accessing the service
 
@@ -123,10 +123,56 @@ The following features are separated into function and nonfunctional, as describ
 
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
+|:large_blue_circle:|5.1.1.2.1|_Replace me_|
 
-#### 5.1.2 Backend Requirements
+#### 5.1.2 Back-end
+
+##### 5.1.2.1 Application Server
+
+| Priority | Identifier | Requirement Description | 
+|:--------:|:-----------|:------------------------|
+|:large_blue_circle:|5.1.2.1.1|_Replace me_|
+
+##### 5.1.2.2 Platform as a service
+
+| Priority | Identifier | Requirement Description | 
+|:--------:|:-----------|:------------------------|
+|:large_blue_circle:|5.1.2.2.1|_Replace me_|
+
+##### 5.1.2.3 Hosting games
+| Priority | Identifier | Requirement Description | 
+|:--------:|:-----------|:------------------------|
+|:large_blue_circle:|5.1.2.3.1|_Replace me_|
 
 ### 5.2 Non-Functional Requirements
+
+#### 5.2.1 Performance & Reliability Requirements
+
+##### 5.2.1.1 Front-end
+
+| Priority | Identifier | Requirement Description | 
+|:--------:|:-----------|:------------------------|
+|:large_blue_circle:|5.2.1.1.1|_Replace me_|
+
+##### 5.2.1.2 Back-end
+
+| Priority | Identifier | Requirement Description | 
+|:--------:|:-----------|:------------------------|
+|:large_blue_circle:|5.2.1.2.1|_Replace me_|
+
+#### 5.2.2 Security Requirements
+
+##### 5.2.2.1 Front-end
+
+| Priority | Identifier | Requirement Description | 
+|:--------:|:-----------|:------------------------|
+|:large_blue_circle:|5.2.2.1.1|_Replace me_|
+
+##### 5.2.2.2 Back-end
+
+| Priority | Identifier | Requirement Description | 
+|:--------:|:-----------|:------------------------|
+|:large_blue_circle:|5.2.2.2.1|_Replace me_|
 
 [Back to the top](Requirements Document#sections)
 

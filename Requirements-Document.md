@@ -110,14 +110,19 @@ The following features are separated into function and nonfunctional, as describ
 
 ##### 5.1.1.1 Accessing the service
 
-| Priority | Identifier | Requirement Descripton 
-|:------:|:--------|:--------------|
+| Priority | Identifier | Requirement Description | 
+|:--------:|:-----------|:------------------------|
 |:large_blue_circle:|5.1.1.1.1|Given the URL of the service, be able to load it in a web browser|
 |:large_blue_circle:|5.1.1.1.2| Upon accessing the service, be presented with a list of possible games to play
 |:large_blue_circle:|5.1.1.1.3| Clicking the icon or name of any shown game will lead to a screen allowing a new game to be created or to join an existing game.
 |:large_blue_circle:|5.1.1.1.4| Allow the user to back or cancel out of a selected game screen back into the game selection screen
 |:large_blue_circle:|5.1.1.1.5| In the selected game screen, allow a user to create a new game or to join a new game
 |:large_blue_circle:|5.1.1.1.6| 
+
+##### 5.1.1.2 Playing a game
+
+| Priority | Identifier | Requirement Description | 
+|:--------:|:-----------|:------------------------|
 
 #### 5.1.2 Backend Requirements
 

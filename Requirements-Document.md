@@ -1,5 +1,5 @@
 # Requirements Document for the Party Game Platform
-### v.1 - January 30, 2016
+v.1 - January 30, 2016
 
 # Sections
 1. [Introduction](#1-introduction)

@@ -1,10 +1,10 @@
 # Sections
 1. [Introduction](#1-introduction)
-2. [Organization Requirements](Requirements Document#2-organization-requirements)
-3. [General Description](Requirements Document#3-general-description)
-4. [User Requirements](Requirements Document#4-user-requirements)
-5. [Specific Requirements](Requirements Document#5-specific-requirements)
-6. [Appendix](Requirements Document#6-appendix)
+2. [Organization Requirements](#2-organization-requirements)
+3. [General Description](#3-general-description)
+4. [User Requirements](#4-user-requirements)
+5. [Specific Requirements](#5-specific-requirements)
+6. [Appendix](#6-appendix)
 
 # 1. Introduction
 
@@ -18,7 +18,7 @@ The intended audience for this document is:
 
 ### 1.2 Scope
 
-This project will result in a web application called the Party Game Platform. The application will provide a web accessible platform for playing games designed for a casual setting that are interacted with via mobile devices. By utilizing a common device that a most Americans have access to, the platform can provide accessible, easily used entertainment in a variety of locations and scenarios. [2]
+This project will result in a web application called the Party Game Platform. The application will provide a web accessible platform for playing games designed for a casual setting that are interacted with via mobile devices. By utilizing a common device that a most Americans have access to, the platform can provide accessible, easily used entertainment in a variety of locations and scenarios. [\[2\]](#cite2)
 
 While it may be used across multiple locations, the intended use of the application is with multiple individuals playing in the same location to allow for a social element of entertainment. 
 
@@ -26,7 +26,7 @@ While it may be used across multiple locations, the intended use of the applicat
 
 The remainder of this document is split into sections that detail various aspects of the project. The Organization Requirements outline the aims of the development group in regards to the project. The General Description provides a high level description of the factors that affect the product. The User Requirements outlines the product from a user's perspective. The Specific Requirements layout the functional and nonfunctional requirements for the product in detail. Finally, the Appendix contains supplementary information needed for this document.
 
-[Back to the top](Requirements Document#sections)
+[Back to the top](#sections)
 
 # 2. Organization Requirements
 
@@ -36,7 +36,7 @@ The Minimum Viable Product (MVP) will consist of a working version of the server
 * Server Platform
   * Be accessible from a public URL or IP address
   * Accept connections from any device with a modern Web browser
-    * Modern browser, meaning capable of handling HTML5, CSS3, and ES5 [3]
+    * Modern browser, meaning capable of handling HTML5, CSS3, and ES5 [\[3\]](#cite3)
   * Host a working game
 * Functioning Game
   * Allow a user to connect to the platform
@@ -53,7 +53,7 @@ Pending the successful completion of a Minimum Viable Product to serve as a prot
 
 The determination of which of these paths, if any, is taken will need to be determined by the parent organization as the Minimum Viable Product reaches completion. Other issues that will need to be resolved at that time will include the license under which the software is released as well as equity / ownership of the product if it becomes commercially viable.
 
-[Back to the top](Requirements Document#sections)
+[Back to the top](#sections)
 
 # 3. General Description
 
@@ -67,13 +67,13 @@ The web application will be publicly reachable from a hosted location with any I
 
 ### 3.3 Assumptions & Dependencies
 
-The first fundamental assumption of this platform is that the users will each have a device capable of loading a website designed with the ReactJS framework. [4] Research has shown that a large majority of Americans own some form of mobile computing device, so the development organization feels that this it is an acceptably safe to make the assumption that enough devices will be present at a normal social gathering to play a game. [2] [5]
+The first fundamental assumption of this platform is that the users will each have a device capable of loading a website designed with the ReactJS framework. [\[4\]](#cite4) Research has shown that a large majority of Americans own some form of mobile computing device, so the development organization feels that this it is an acceptably safe to make the assumption that enough devices will be present at a normal social gathering to play a game. [\[2\]](#cite2) [\[5\]](#cite5)
 
-The second fundamental assumption this project makes is that the users will have access to a publicly available server hosting the platform, either through private cellular data plans or wifi internet access. Research from the Pew Research Center indicates that 80% of Americans have internet access either through a home broadband connection (67%) or through a smart phone (13%). [6] Again, the team feels comfortable that internet access is prevalent for a large portion of Americans to have access to the project.
+The second fundamental assumption this project makes is that the users will have access to a publicly available server hosting the platform, either through private cellular data plans or wifi internet access. Research from the Pew Research Center indicates that 80% of Americans have internet access either through a home broadband connection (67%) or through a smart phone (13%). [\[6\]](#cite6) Again, the team feels comfortable that internet access is prevalent for a large portion of Americans to have access to the project.
 
 The third assumption made is that a server capable of running Scala, serving ReactJS, and handling internet requests will be available to host the platform and respond to requests made to the service.
 
-[Back to the top](Requirements Document#sections)
+[Back to the top](#sections)
 
 # 4. User Requirements
 
@@ -133,7 +133,7 @@ These users are far more technically advanced, and will use a Game Design Specif
 * U2. Developers should have a way to report other games as being obscene or otherwise inappropriate
 * U3. Developers should have process to submit a game for verification or inspection to prevent malware or damaging software to be uploaded as a game
 
-[Back to the top](Requirements Document#sections)
+[Back to the top](#sections)
 
 # 5. Specific Requirements
 
@@ -264,16 +264,16 @@ The following features are separated into function and nonfunctional, as describ
 |:large_blue_circle:|5.2.2.2.1| Ensure that the API does not leak any user information given
 |:large_blue_circle:|5.2.2.2.2| Maintain a secure connection between the application server and the back-end data store
 
-[Back to the top](Requirements Document#sections)
+[Back to the top](#sections)
 
 # 6. Appendix
 
 ### 6.1 References
 1. IEEE guide for software requirements specifications (1984). doi:10.1109/IEEESTD.1984.119205<a name="cite1"/>
-2. [U.S. Smartphone Use in 2015](http://www.pewinternet.org/2015/04/01/us-smartphone-use-in-2015/)
-3. [ECMAScript 5 Compatibility Table](http://kangax.github.io/compat-table/es5/)
-4. [ReactJS](https://facebook.github.io/react/index.html)
-5. [The Demographics of Device Ownership](http://www.pewinternet.org/2015/10/29/the-demographics-of-device-ownership/)
-6. [Home Broadband 2015](http://www.pewinternet.org/2015/12/21/home-broadband-2015/)
+2. [U.S. Smartphone Use in 2015](http://www.pewinternet.org/2015/04/01/us-smartphone-use-in-2015/)<a name="cite2"/>
+3. [ECMAScript 5 Compatibility Table](http://kangax.github.io/compat-table/es5/)<a name="cite3"/>
+4. [ReactJS](https://facebook.github.io/react/index.html)<a name="cite4"/>
+5. [The Demographics of Device Ownership](http://www.pewinternet.org/2015/10/29/the-demographics-of-device-ownership/)<a name="cite5"/>
+6. [Home Broadband 2015](http://www.pewinternet.org/2015/12/21/home-broadband-2015/)<a name="cite6"/>
 
-[Back to the top](Requirements Document#sections)
+[Back to the top](#sections)

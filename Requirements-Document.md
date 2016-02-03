@@ -48,6 +48,7 @@ The Minimum Viable Product (MVP) will consist of a working version of the server
 ### 2.2 Future Vision
 
 Pending the successful completion of a Minimum Viable Product to serve as a prototype and demonstration platform, this product can be continued in a couple of ways:
+
 1. The product remains open-sourced to allow anyone else to continue development on the platform for personal and/or commercial use. 
 2. The product continues to be developed and improved for a production environment. It can then be hosted for the general public to utilize at their discretion and for their entertainment. The product could be sold in sessions or in a subscription model to pay for the hosting costs and future development work. An alternative is to setup a donation fund while allowing games to be played at no cost.
 

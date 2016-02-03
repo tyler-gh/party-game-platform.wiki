@@ -137,7 +137,7 @@ These users are far more technically advanced, and will use a Game Design Specif
 
 # 5. Specific Requirements
 
-This section will encompass the detailed requirements that describe what is needed to be implemented for the product. The functional requirements outline key points of behavior and the user experience, while the nonfunctional requirements describe other requirements that will factor into the success of the project, such as user security, reliability, and performance. Within this section, there are features that are critical for the minimum viable product, features that are a priority but are not critical, and finally features that would enhance the product but are ultimately optional. The are denoted through the following symbols:
+This section will encompass the detailed requirements that describe what is needed to be implemented for the product. The functional requirements outline key points of behavior and the user experience, while the nonfunctional requirements describe other requirements that will factor into the success of the project, such as user security, reliability, and performance. Within this section, there are features that are critical for the minimum viable product, features that are a priority but are not critical, and finally features that would enhance the product but are ultimately optional. They are denoted through the following symbols:
 
 | Symbol | Meaning |
 |:------:|:--------|

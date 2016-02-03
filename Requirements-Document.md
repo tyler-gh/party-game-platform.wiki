@@ -36,7 +36,7 @@ The Minimum Viable Product (MVP) will consist of a working version of the server
 * Server Platform
   * Be accessible from a public URL or IP address
   * Accept connections from any device with a modern Web browser
-    * Modern browser, meaning capable of handling HTML5, CSS3, and ES5 [\[3\]](#cite3)
+    * Modern browser meaning capable of handling HTML5, CSS3, and Javascript ES5 [\[3\]](#cite3)
   * Host a working game
 * Functioning Game
   * Allow a user to connect to the platform

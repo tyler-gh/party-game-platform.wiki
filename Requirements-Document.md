@@ -10,7 +10,7 @@
 
 ### 1.1 Purpose
  
-The purpose behind this Requirements Document is provide a succinct specification of the Party Game Platform project, summary of expected features, and desired user experience. It aims to provide the documentation to convey all necessary information for building and implementing the project to completion. Many parts of this document, particularly the section headings and overall layout, are based on the concepts and specifications given in the IEEE guide for software requirements specifications. [\[1\]](#cite1)
+The purpose behind this Requirements Document is provide a succinct specification of the Party Game Platform project, summary of expected features, and desired user experience. It aims to provide the documentation to convey all necessary information for building and implementing the project to completion. Many parts of this document, particularly the section headings and overall layout, are based on the concepts and specifications given in the IEEE guide for software requirements specifications [\[1\]](#cite1).
 
 The intended audience for this document includes:
 * Developers who will be designing and implementing the project
@@ -18,7 +18,7 @@ The intended audience for this document includes:
 
 ### 1.2 Scope
 
-This project will result in a web application called the Party Game Platform. The application will provide a web accessible platform for playing games designed for a casual setting that are interacted with via mobile devices. By utilizing a common device that a most Americans have access to, the platform can provide accessible, easily used entertainment in a variety of locations and scenarios. [\[2\]](#cite2)
+This project will result in a web application called the Party Game Platform. The application will provide a web accessible platform for playing games designed for a casual setting that are interacted with via mobile devices. By utilizing a common device that a most Americans have access to, the platform can provide accessible, easily used entertainment in a variety of locations and scenarios [\[2\]](#cite2).
 
 While it may be used across multiple locations, the intended use of the application is with multiple individuals playing in the same location to allow for a social element of entertainment. 
 
@@ -67,9 +67,9 @@ The web application will be publicly reachable from a hosted location with any I
 
 ### 3.3 Assumptions & Dependencies
 
-The first fundamental assumption of this platform is that the users will each have a device capable of loading a website designed with the ReactJS framework. [\[4\]](#cite4) Research has shown that a large majority of Americans own some form of mobile computing device, so the development organization feels that this it is an acceptably safe to make the assumption that enough devices will be present at a normal social gathering to play a game. [\[2\]](#cite2) [\[5\]](#cite5)
+The first fundamental assumption of this platform is that the users will each have a device capable of loading a website designed with the ReactJS framework [\[4\]](#cite4). Research has shown that a large majority of Americans own some form of mobile computing device, so the development organization feels that this it is an acceptably safe to make the assumption that enough devices will be present at a normal social gathering to play a game [\[2\]](#cite2) [\[5\]](#cite5).
 
-The second fundamental assumption this project makes is that the users will have access to a publicly available server hosting the platform, either through private cellular data plans or wifi internet access. Research from the Pew Research Center indicates that 80% of Americans have internet access either through a home broadband connection (67%) or through a smart phone (13%). [\[6\]](#cite6) Again, the team feels comfortable that internet access is prevalent for a large portion of Americans to have access to the project.
+The second fundamental assumption this project makes is that the users will have access to a publicly available server hosting the platform, either through private cellular data plans or wifi internet access. Research from the Pew Research Center indicates that 80% of Americans have internet access either through a home broadband connection (67%) or through a smart phone (13%) [\[6\]](#cite6). Again, the team feels comfortable that internet access is prevalent for a large portion of Americans to have access to the project.
 
 The third assumption made is that a server capable of running Scala, serving ReactJS, and handling internet requests will be available to host the platform and respond to requests made to the service.
 

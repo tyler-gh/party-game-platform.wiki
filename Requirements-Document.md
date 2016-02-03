@@ -1,5 +1,5 @@
 # Sections
-1. [Introduction](Requirements Document#1-introduction)
+1. [Introduction](#1-introduction)
 2. [Organization Requirements](Requirements Document#2-organization-requirements)
 3. [General Description](Requirements Document#3-general-description)
 4. [User Requirements](Requirements Document#4-user-requirements)
@@ -10,7 +10,7 @@
 
 ### 1.1 Purpose
  
-The purpose behind this Requirements Document is provide a succinct specification of the Party Game Platform project, summary of expected features, desired user experience. It aims to provide the documentation to convey all necessary information for building and implementing the project to completion. Many parts of this document, particularly the section headings and overall layout, are based on the concepts and specifications given in the IEEE guide for software requirements specifications. [\[1\]](Requirements Document#cite1)
+The purpose behind this Requirements Document is provide a succinct specification of the Party Game Platform project, summary of expected features, desired user experience. It aims to provide the documentation to convey all necessary information for building and implementing the project to completion. Many parts of this document, particularly the section headings and overall layout, are based on the concepts and specifications given in the IEEE guide for software requirements specifications. [\[1\]](#cite1)
 
 The intended audience for this document is:
 * Developers who will be designing and implementing the project
@@ -269,7 +269,7 @@ The following features are separated into function and nonfunctional, as describ
 # 6. Appendix
 
 ### 6.1 References
-1. IEEE guide for software requirements specifications (1984). doi:10.1109/IEEESTD.1984.119205(#cite1)
+1. IEEE guide for software requirements specifications (1984). doi:10.1109/IEEESTD.1984.119205<a name="cite1"/>
 2. [U.S. Smartphone Use in 2015](http://www.pewinternet.org/2015/04/01/us-smartphone-use-in-2015/)
 3. [ECMAScript 5 Compatibility Table](http://kangax.github.io/compat-table/es5/)
 4. [ReactJS](https://facebook.github.io/react/index.html)

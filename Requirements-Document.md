@@ -269,7 +269,7 @@ The following features are separated into function and nonfunctional, as describ
 # 6. Appendix
 
 ### 6.1 References
-[1.](#cite1) IEEE guide for software requirements specifications (1984). doi:10.1109/IEEESTD.1984.119205
+1. IEEE guide for software requirements specifications (1984). doi:10.1109/IEEESTD.1984.119205(#cite1)
 2. [U.S. Smartphone Use in 2015](http://www.pewinternet.org/2015/04/01/us-smartphone-use-in-2015/)
 3. [ECMAScript 5 Compatibility Table](http://kangax.github.io/compat-table/es5/)
 4. [ReactJS](https://facebook.github.io/react/index.html)

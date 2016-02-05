@@ -34,18 +34,23 @@ The remainder of this document is split into sections that detail various aspect
 
 ### 2.1 Minimum Viable Product
 
-The Minimum Viable Product (MVP) will consist of a working version of the server platform as well as one functioning game. To provide further expectations for our MVP, each of those components will have the following requirements:
-* Server Platform 
-  * Be accessible from a public URL or IP address (Requirements [B.A.1-5](#5121-application-server))
-  * Accept connections from any device with a modern Web browser (Requirements [B.A.1-5](#5121-application-server))
-    * Modern browser meaning capable of handling HTML5, CSS3, and JavaScript ES5 [\[3\]](#cite3)
-  * Host a working game (Requirements [B.H.1-4](#5211-hosting-games))
-* Functioning Game
-  * Allow a user to connect to the platform (Requirements [F.A.1-5](#5111-accessing-the-service))
-  * Allow a user to create a game (Requirements [F.C.1-5](#5112-creating-and-joining-a-game))
-  * Allow other users to join a created game (Requirements [F.C.6-15](#5112-creating-and-joining-a-game))
-  * Allow for a group of users to play completely through a game together (Requirements [F.P.1-9](#5113-playing-a-game))
-  * Be intuitive enough for most individuals to know how to play within 15 seconds (Requirements [F.R.1-3](#5211-front-end))
+The Minimum Viable Product (MVP) will consist of a working version of the server platform as well as one functioning game. To provide further expectations for our MVP, each of those components will have the following features:
+
+#### 2.1.1 Server Platform
+
+| Feature Description | Related Requirements |
+|:--------------------|:---------------------|
+| Be accessible from a public URL or IP address | [B.A.1-5](#5121-application-server) |
+| Accept connections from any device with a modern Web browser | [B.A.1-5](#5121-application-server) |
+| Host a working game | [B.H.1-4](#5211-hosting-games) |
+
+#### 2.1.2 Functioning Game
+
+| Allow a user to connect to the platform | [F.A.1-5](#5111-accessing-the-service) |
+| Allow a user to create a game | [F.C.1-5](#5112-creating-and-joining-a-game) |
+| Allow other users to join a created game | [F.C.6-15](#5112-creating-and-joining-a-game) |
+| Allow for a group of users to play completely through a game together | [F.P.1-9](#5113-playing-a-game) |
+| Be intuitive enough for most individuals to know how to play within 15 seconds | [F.R.1-3](#5211-front-end) |
 
 ### 2.2 Semester Goal
 
@@ -74,9 +79,9 @@ The web application will be publicly reachable from a hosted location with any I
 
 ### 3.3 Assumptions & Dependencies
 
-The first fundamental assumption of this platform is that the users will each have a device capable of loading a website designed with the ReactJS framework [\[4\]](#cite4). Research has shown that a large majority of Americans own some form of mobile computing device, so the development organization feels that this it is an acceptably safe to make the assumption that enough devices will be present at a normal social gathering to play a game [\[2\]](#cite2) [\[5\]](#cite5).
+The first fundamental assumption of this platform is that the users will each have a device capable of loading a website designed with the ReactJS framework [\[3\]](#cite3). Research has shown that a large majority of Americans own some form of mobile computing device, so the development organization feels that this it is an acceptably safe to make the assumption that enough devices will be present at a normal social gathering to play a game [\[2\]](#cite2) [\[4\]](#cite4).
 
-The second fundamental assumption this project makes is that the users will have access to a publicly available server hosting the platform, either through private cellular data plans or wifi internet access. Research from the Pew Research Center indicates that 80% of Americans have internet access either through a home broadband connection (67%) or through a smart phone (13%) [\[6\]](#cite6). Again, the team feels comfortable that internet access is prevalent for a large portion of Americans to have access to the project.
+The second fundamental assumption this project makes is that the users will have access to a publicly available server hosting the platform, either through private cellular data plans or wifi internet access. Research from the Pew Research Center indicates that 80% of Americans have internet access either through a home broadband connection (67%) or through a smart phone (13%) [\[5\]](#cite5). Again, the team feels comfortable that internet access is prevalent for a large portion of Americans to have access to the project.
 
 The third assumption made is that a server capable of running Scala, serving ReactJS, and handling internet requests will be available to host the platform and respond to requests made to the service.
 
@@ -234,9 +239,8 @@ The following requirements are separated into function and nonfunctional, as des
 ### 6.1 References
 6.1.1 IEEE guide for software requirements specifications (1984). doi:10.1109/IEEESTD.1984.119205<a name="cite1"/>
 6.1.2 [U.S. Smartphone Use in 2015](http://www.pewinternet.org/2015/04/01/us-smartphone-use-in-2015/)<a name="cite2"/>
-6.1.3 [ECMAScript 5 Compatibility Table](http://kangax.github.io/compat-table/es5/)<a name="cite3"/>
-6.1.4 [ReactJS](https://facebook.github.io/react/index.html)<a name="cite4"/>
-6.1.5 [The Demographics of Device Ownership](http://www.pewinternet.org/2015/10/29/the-demographics-of-device-ownership/)<a name="cite5"/>
-6.1.6 [Home Broadband 2015](http://www.pewinternet.org/2015/12/21/home-broadband-2015/)<a name="cite6"/>
+6.1.3 [ReactJS](https://facebook.github.io/react/index.html)<a name="cite3"/>
+6.1.4 [The Demographics of Device Ownership](http://www.pewinternet.org/2015/10/29/the-demographics-of-device-ownership/)<a name="cite4"/>
+6.1.5 [Home Broadband 2015](http://www.pewinternet.org/2015/12/21/home-broadband-2015/)<a name="cite5"/>
 
 [Back to the top](#sections)

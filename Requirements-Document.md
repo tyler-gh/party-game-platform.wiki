@@ -239,10 +239,10 @@ The following requirements are separated into function and nonfunctional, as des
 # 6. Appendix
 
 ### 6.1 References
-6.1.1 IEEE guide for software requirements specifications (1984). doi:10.1109/IEEESTD.1984.119205<a name="cite1"/>
-6.1.2 [U.S. Smartphone Use in 2015](http://www.pewinternet.org/2015/04/01/us-smartphone-use-in-2015/)<a name="cite2"/>
-6.1.3 [ReactJS](https://facebook.github.io/react/index.html)<a name="cite3"/>
-6.1.4 [The Demographics of Device Ownership](http://www.pewinternet.org/2015/10/29/the-demographics-of-device-ownership/)<a name="cite4"/>
-6.1.5 [Home Broadband 2015](http://www.pewinternet.org/2015/12/21/home-broadband-2015/)<a name="cite5"/>
+6.1.1 IEEE guide for software requirements specifications (1984). doi:10.1109/IEEESTD.1984.119205<a name="cite1"/>  
+6.1.2 [U.S. Smartphone Use in 2015](http://www.pewinternet.org/2015/04/01/us-smartphone-use-in-2015/)<a name="cite2"/>  
+6.1.3 [ReactJS](https://facebook.github.io/react/index.html)<a name="cite3"/>  
+6.1.4 [The Demographics of Device Ownership](http://www.pewinternet.org/2015/10/29/the-demographics-of-device-ownership/)<a name="cite4"/>  
+6.1.5 [Home Broadband 2015](http://www.pewinternet.org/2015/12/21/home-broadband-2015/)<a name="cite5"/>  
 
 [Back to the top](#sections)

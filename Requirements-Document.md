@@ -52,7 +52,7 @@ The Minimum Viable Product (MVP) will consist of a working version of the server
 | Allow a user to create a game | [F.C.1-5](#5112-creating-and-joining-a-game) |
 | Allow other users to join a created game | [F.C.6-15](#5112-creating-and-joining-a-game) |
 | Allow for a group of users to play completely through a game together | [F.P.1-9](#5113-playing-a-game) |
-| Be intuitive enough for most individuals to know how to play within 15 seconds | [F.R.1-3](#5211-front-end) |
+| Be intuitive and performs well enough for most individuals to begin playing a game within 15 seconds | [F.R.1-3](#5211-front-end), [B.R.1-3](#5212-back-end) |
 
 ### 2.2 Semester Goal
 

@@ -1,5 +1,4 @@
-# Requirements Document for the Party Game Platform
-v.1 - January 30, 2016
+v.2 - February 5, 2016
 
 # Sections
 1. [Introduction](#1-introduction)
@@ -39,7 +38,7 @@ The Minimum Viable Product (MVP) will consist of a working version of the server
 * Server Platform
   * Be accessible from a public URL or IP address
   * Accept connections from any device with a modern Web browser
-    * Modern browser meaning capable of handling HTML5, CSS3, and Javascript ES5 [\[3\]](#cite3)
+    * Modern browser meaning capable of handling HTML5, CSS3, and JavaScript ES5 [\[3\]](#cite3)
   * Host a working game
 * Functioning Game
   * Allow a user to connect to the platform
@@ -48,7 +47,11 @@ The Minimum Viable Product (MVP) will consist of a working version of the server
   * Allow for a group of users to play completely through a game together
   * Be intuitive enough for most individuals to know how to play within 15 seconds
 
-### 2.2 Future Vision
+### 2.2 Semester Goal
+
+The goal for this semester is to complete the Minimum Viable Product, as described in [2.1 Minimum Viable Product](#21-minimum-viable-product). 
+
+### 2.3 Future Vision
 
 Pending the successful completion of a Minimum Viable Product to serve as a prototype and demonstration platform, this product can be continued in a couple of ways:
 

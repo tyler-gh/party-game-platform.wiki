@@ -42,7 +42,7 @@ The Minimum Viable Product (MVP) will consist of a working version of the server
 |:--------------------|:---------------------|
 | Be accessible from a public URL or IP address | [B.A.1-5](#5121-application-server) |
 | Accept connections from any device with a modern Web browser | [B.A.1-5](#5121-application-server) |
-| Host a working game | [B.H.1-4](#5211-hosting-games) |
+| Host a working game | [B.H.1-4](#5122-hosting-games) |
 
 #### 2.1.2 Functioning Game
 

@@ -52,7 +52,7 @@ The Minimum Viable Product (MVP) will consist of a working version of the server
 | Allow a user to create a game | [F.C.1-5](#5112-creating-and-joining-a-game) |
 | Allow other users to join a created game | [F.C.6-15](#5112-creating-and-joining-a-game) |
 | Allow for a group of users to play completely through a game together | [F.P.1-9](#5113-playing-a-game) |
-| Be intuitive and performs well enough for most individuals to begin playing a game within 15 seconds | [F.R.1-3](#5211-front-end), [B.R.1-3](#5212-back-end) |
+| Be intuitive and performs well enough for most individuals to begin playing a game within 30 seconds | [F.R.1-3](#5211-front-end), [B.R.1-3](#5212-back-end) |
 
 ### 2.2 Semester Goal
 
@@ -171,9 +171,9 @@ The following requirements are separated into function and nonfunctional, as des
 
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
-| :black_circle: |F.U.1| Provide a portal to allow other developers to upload games (see [5.1.2.2](Requirements-Document#5122-platform-as-a-service))
-| :black_circle: |F.U.2| Provide documentation outlining the API for developing a valid game that is supported by the server 
-| :black_circle: |F.U.3| Enable moderation of games to prevent obscene games on the platform 
+|:black_circle:|F.U.1| Provide a portal to allow other developers to upload games (see [5.1.2.2](Requirements-Document#5122-platform-as-a-service))
+|:black_circle:|F.U.2| Provide documentation outlining the API for developing a valid game that is supported by the server 
+|:black_circle:|F.U.3| Enable moderation of games to prevent obscene games on the platform 
 | :red_circle: |F.U.4| Provide a listing of other third-party games 
 
 #### 5.1.2 Back-end
@@ -193,8 +193,8 @@ The following requirements are separated into function and nonfunctional, as des
 |:--------:|:-----------|:------------------------|
 |:large_blue_circle:|B.H.1| Relay information from a master client to other clients as indicated by the master client
 |:large_blue_circle:|B.H.2| As directed by a master client, or if a game becomes inactive, terminate a game round or restart one
-| :large_blue_circle: |B.H.3| As indicated by the master client, track the actions of a game round and store the actions until the game round ceases to exist or is restarted
-| :large_blue_circle: |B.H.4| Upon request, return the actions of a game round in order to facilitate a synchronization of clients that become disconnected or are out of sync
+|:large_blue_circle:|B.H.3| As indicated by the master client, track the actions of a game round and store the actions until the game round ceases to exist or is restarted
+|:large_blue_circle:|B.H.4| Upon request, return the actions of a game round in order to facilitate a synchronization of clients that become disconnected or are out of sync
 
 ### 5.2 Non-Functional Requirements
 
@@ -222,17 +222,17 @@ The following requirements are separated into function and nonfunctional, as des
 
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
-|:large_blue_circle:|F.S.1| Ensure the all inputs are secure against any form of injection attacks
-|:large_blue_circle:|F.S.2| Ensure that no data is leaked between clients within a game party
-|:large_blue_circle:|F.S.3| Ensure that no data is leaked between game parties on the same server
-|:large_blue_circle:|F.S.4| Synchronize actions across clients within a party to prevent cheating or general malfeasance
+|:black_circle:|F.S.1| Ensure the all inputs are secure against any form of injection attacks
+|:black_circle:|F.S.2| Ensure that no data is leaked between clients within a game party
+|:black_circle:|F.S.3| Ensure that no data is leaked between game parties on the same server
+|:black_circle:|F.S.4| Synchronize actions across clients within a party to prevent cheating or general malfeasance
 
 ##### 5.2.2.2 Back-end
 
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
-|:large_blue_circle:|B.S.1| Ensure that the API does not leak any user information given
-|:large_blue_circle:|B.S.2| Maintain a secure connection between the application server and the back-end data store
+|:black_circle:|B.S.1| Ensure that the API does not leak any user information given
+|:black_circle:|B.S.2| Maintain a secure connection between the application server and the back-end data store
 
 [Back to the top](#sections)
 

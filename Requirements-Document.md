@@ -46,6 +46,8 @@ The Minimum Viable Product (MVP) will consist of a working version of the server
 
 #### 2.1.2 Functioning Game
 
+| Feature Description | Related Requirements |
+|:--------------------|:---------------------|
 | Allow a user to connect to the platform | [F.A.1-5](#5111-accessing-the-service) |
 | Allow a user to create a game | [F.C.1-5](#5112-creating-and-joining-a-game) |
 | Allow other users to join a created game | [F.C.6-15](#5112-creating-and-joining-a-game) |

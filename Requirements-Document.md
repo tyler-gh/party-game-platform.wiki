@@ -121,7 +121,7 @@ The following requirements are separated into function and nonfunctional, as des
 
 #### 5.1.1 Front-end
 
-##### 5.1.1.1 - Accessing the service - F.A.
+##### 5.1.1.1 Accessing the service - F.A.
 
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
@@ -131,7 +131,7 @@ The following requirements are separated into function and nonfunctional, as des
 |:large_blue_circle:|F.A.4| Allow the user to back or cancel out of a selected game screen back into the game selection screen
 |:large_blue_circle:|F.A.5| In the selected game screen, allow a user to create a new game or to join a new game
 
-##### 5.1.1.2 - Creating and joining a game - F.C.
+##### 5.1.1.2 Creating and joining a game - F.C.
 
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
@@ -151,7 +151,7 @@ The following requirements are separated into function and nonfunctional, as des
 |:large_blue_circle:|F.C.14| If the start timer completes without cancellation, proceed to load the game for all players
 | :black_circle: |F.C.15| Allow the device responsible for creating the game to have the option of also functioning as a controllable device
 
-##### 5.1.1.3 - Playing a game - F.P.
+##### 5.1.1.3 Playing a game - F.P.
 
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
@@ -167,7 +167,7 @@ The following requirements are separated into function and nonfunctional, as des
 | :black_circle: |F.P.10 | Allow the main display device to close or restart the current game
 | :red_circle: | F.P.11 | Allow players that are not part of the original game party to join the game in a spectator mode
 
-##### 5.1.1.4 - Uploading third-party games - F.U.
+##### 5.1.1.4 Uploading third-party games - F.U.
 
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
@@ -178,7 +178,7 @@ The following requirements are separated into function and nonfunctional, as des
 
 #### 5.1.2 Back-end
 
-##### 5.1.2.1 - Application Server - B.A.
+##### 5.1.2.1 Application Server - B.A.
 
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
@@ -188,7 +188,7 @@ The following requirements are separated into function and nonfunctional, as des
 |:large_blue_circle:|B.A.4| Allow clients to create a game round with a specific game, and designating this client as the master client for a game round
 |:large_blue_circle:|B.A.5| Allow clients to join a game using a supplied game code. This will have the client join a game party
 
-##### 5.1.2.2 - Hosting games - B.H.
+##### 5.1.2.2 Hosting games - B.H.
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
 |:large_blue_circle:|B.H.1| Relay information from a master client to other clients as indicated by the master client
@@ -200,7 +200,7 @@ The following requirements are separated into function and nonfunctional, as des
 
 #### 5.2.1 Performance & Reliability Requirements
 
-##### 5.2.1.1 - Front-end - F.R.
+##### 5.2.1.1 Front-end - F.R.
 
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
@@ -208,7 +208,7 @@ The following requirements are separated into function and nonfunctional, as des
 |:large_blue_circle:|F.R.2| Allow any game to be created and be in a waiting room within 30 seconds
 |:large_blue_circle:|F.R.3| Have all screens within the product to be responsive to device display width
 
-##### 5.2.1.2 - Back-end - B.R.
+##### 5.2.1.2 Back-end - B.R.
 
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
@@ -216,9 +216,9 @@ The following requirements are separated into function and nonfunctional, as des
 |:large_blue_circle:|B.R.2| Average response times of less than 250 ms, even under substantial load
 |:large_blue_circle:|B.R.3| In the event of server failure or error, enable the saving of the server state to disk, allowing for the continuation of active games upon reset
 
-#### 5.2.2 - Security Requirements - F.S.
+#### 5.2.2 Security Requirements
 
-##### 5.2.2.1 Front-end
+##### 5.2.2.1 Front-end - F.S.
 
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
@@ -227,7 +227,7 @@ The following requirements are separated into function and nonfunctional, as des
 |:black_circle:|F.S.3| Ensure that no data is leaked between game parties on the same server
 |:black_circle:|F.S.4| Synchronize actions across clients within a party to prevent cheating or general malfeasance
 
-##### 5.2.2.2 - Back-end - B.S.
+##### 5.2.2.2 Back-end - B.S.
 
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|

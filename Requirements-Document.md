@@ -115,11 +115,11 @@ This section will encompass the detailed requirements that describe what is need
 |:black_circle:| Priority feature|
 |:red_circle:| Optional feature | 
 
-The following requirements are separated into function and nonfunctional, as described above, then segregated into their technical domains (the client-side, or "Front-end", and the server-side, or "Back-end" of the application), followed by a final division into feature summaries. The tasks are ordered first by priority as indicated by the previously mentioned symbols and then by logical order of appearance or use within the product. In addition, each requirement is given a unique identifier so that each requirement can be traced across the development of the project.
+The following requirements are separated into function and nonfunctional, as described above, then segregated into their technical domains (the client-side, or "front end", and the server-side, or "back end" of the application), followed by a final division into feature summaries. The tasks are ordered first by priority as indicated by the previously mentioned symbols and then by logical order of appearance or use within the product. In addition, each requirement is given a unique identifier so that each requirement can be traced across the development of the project.
 
 ### 5.1 Functional Requirements
 
-#### 5.1.1 Front-end
+#### 5.1.1 Front end
 
 ##### 5.1.1.1 Accessing the service - F.A.
 
@@ -176,7 +176,7 @@ The following requirements are separated into function and nonfunctional, as des
 |:black_circle:|F.U.3| Enable moderation of games to prevent obscene games on the platform 
 | :red_circle: |F.U.4| Provide a listing of other third-party games 
 
-#### 5.1.2 Back-end
+#### 5.1.2 Back end
 
 ##### 5.1.2.1 Application Server - B.A.
 
@@ -187,7 +187,7 @@ The following requirements are separated into function and nonfunctional, as des
 |:large_blue_circle:|B.A.3| Allow clients to query for information and resources pertaining to a specific game
 |:large_blue_circle:|B.A.4| Allow clients to create a game round with a specific game, and designating this client as the master client for a game round
 |:large_blue_circle:|B.A.5| Allow clients to join a game using a supplied game code. This will have the client join a game party
-|:black_circle:|B.A.6| Accept submissions for third-party developed games from the Frontend client (see F.U.1)
+|:black_circle:|B.A.6| Accept submissions for third-party developed games from the front-end client (see F.U.1)
 |:red_circle:|B.A.7| Analyze uploaded, third-party games for malicious content |
 
 ##### 5.1.2.2 Hosting games - B.H.
@@ -202,7 +202,7 @@ The following requirements are separated into function and nonfunctional, as des
 
 #### 5.2.1 Performance & Reliability Requirements
 
-##### 5.2.1.1 Front-end - F.R.
+##### 5.2.1.1 Front end - F.R.
 
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
@@ -210,7 +210,7 @@ The following requirements are separated into function and nonfunctional, as des
 |:large_blue_circle:|F.R.2| Allow any game to be created and be in a waiting room within 30 seconds
 |:large_blue_circle:|F.R.3| Have all screens within the product to be responsive to device display width
 
-##### 5.2.1.2 Back-end - B.R.
+##### 5.2.1.2 Back end - B.R.
 
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
@@ -220,7 +220,7 @@ The following requirements are separated into function and nonfunctional, as des
 
 #### 5.2.2 Security Requirements
 
-##### 5.2.2.1 Front-end - F.S.
+##### 5.2.2.1 Front end - F.S.
 
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
@@ -229,7 +229,7 @@ The following requirements are separated into function and nonfunctional, as des
 |:black_circle:|F.S.3| Ensure that no data is leaked between game parties on the same server
 |:black_circle:|F.S.4| Synchronize actions across clients within a party to prevent cheating or general malfeasance
 
-##### 5.2.2.2 Back-end - B.S.
+##### 5.2.2.2 Back end - B.S.
 
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|

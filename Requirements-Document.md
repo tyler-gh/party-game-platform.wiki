@@ -40,19 +40,19 @@ The Minimum Viable Product (MVP) will consist of a working version of the server
 
 | Feature Description | Related Requirements |
 |:--------------------|:---------------------|
-| Be accessible from a public URL or IP address | [B.A.1-5](#5121-application-server) |
-| Accept connections from any device with a modern Web browser | [B.A.1-5](#5121-application-server) |
-| Host a working game | [B.H.1-4](#5122-hosting-games) |
+| Be accessible from a public URL or IP address | [B.A.1-5](#5121-application-server---ba) |
+| Accept connections from any device with a modern Web browser | [B.A.1-5](#5121-application-server---ba) |
+| Host a working game | [B.H.1-4](#5122-hosting-games---bh) |
 
 #### 2.1.2 Functioning Game
 
 | Feature Description | Related Requirements |
 |:--------------------|:---------------------|
-| Allow a user to connect to the platform | [F.A.1-5](#5111-accessing-the-service) |
+| Allow a user to connect to the platform | [F.A.1-5](#5111-accessing-the-service---fa) |
 | Allow a user to create a game | [F.C.1-5](#5112-creating-and-joining-a-game) |
-| Allow other users to join a created game | [F.C.6-15](#5112-creating-and-joining-a-game) |
-| Allow for a group of users to play completely through a game together | [F.P.1-9](#5113-playing-a-game) |
-| Be intuitive and performs well enough for most individuals to begin playing a game within 30 seconds | [F.R.1-3](#5211-front-end), [B.R.1-3](#5212-back-end) |
+| Allow other users to join a created game | [F.C.6-15](#5112-creating-and-joining-a-game---fc) |
+| Allow for a group of users to play completely through a game together | [F.P.1-9](#5113-playing-a-game---fp) |
+| Be intuitive and performs well enough for most individuals to begin playing a game within 30 seconds | [F.R.1-3](#5211-front-end---fr), [B.R.1-3](#5212-back-end---br) |
 
 ### 2.2 Semester Goal
 
@@ -147,7 +147,7 @@ The following requirements are separated into function and nonfunctional, as des
 |:large_blue_circle:|F.C.10| If a user tries to join with a username which has already been taken, the user is notified, and must enter an alternative username to join
 |:large_blue_circle:|F.C.11| After a user has selected a username and color, allow the user to indicate completion and show the previously mentioned waiting room screen
 |:large_blue_circle:|F.C.12| When any user in the waiting room selects to start the game, show a timer of 5 seconds in order to allow any user to cancel the start
-|:large_blue_circle:|F.C.13| If the start timer of the waiting room is canceled, simply continue to show the waiting room as stated in requirements 5.1.1.2.2-5
+|:large_blue_circle:|F.C.13| If the start timer of the waiting room is canceled, simply continue to show the waiting room as stated in requirements F.C.2-5
 |:large_blue_circle:|F.C.14| If the start timer completes without cancellation, proceed to load the game for all players
 | :black_circle: |F.C.15| Allow the device responsible for creating the game to have the option of also functioning as a controllable device
 
@@ -162,8 +162,8 @@ The following requirements are separated into function and nonfunctional, as des
 |:large_blue_circle:|F.P.5| The device that created the game should show general information at the individual game developer's discretion
 |:large_blue_circle:|F.P.6| Player devices should show enough information to be able to play the game even without a main display device
 |:large_blue_circle:|F.P.7| When a game is completed, the player devices should be shown an option to either end the game or to restart the selected game with the current party
-|:large_blue_circle:|F.P.8| If the option to close a completed game is selected, all devices should be directed back to the game list screen detailed in 5.1.1.1.2
-|:large_blue_circle:|F.P.9| If the option to restart a completed game is selected, all devices should be set to restart the game as described in 5.1.1.2.14 and 5.1.1.3.1
+|:large_blue_circle:|F.P.8| If the option to close a completed game is selected, all devices should be directed back to the game list screen detailed in F.A.2
+|:large_blue_circle:|F.P.9| If the option to restart a completed game is selected, all devices should be set to restart the game as described in F.C.14 and F.P.1
 | :black_circle: |F.P.10 | Allow the main display device to close or restart the current game
 | :red_circle: | F.P.11 | Allow players that are not part of the original game party to join the game in a spectator mode
 
@@ -171,7 +171,7 @@ The following requirements are separated into function and nonfunctional, as des
 
 | Priority | Identifier | Requirement Description | 
 |:--------:|:-----------|:------------------------|
-|:black_circle:|F.U.1| Provide a portal to allow other developers to upload games (see [5.1.2.2](Requirements-Document#5122-platform-as-a-service))
+|:black_circle:|F.U.1| Provide a portal to allow other developers to upload games (see B.A.6)
 |:black_circle:|F.U.2| Provide documentation outlining the API for developing a valid game that is supported by the server 
 |:black_circle:|F.U.3| Enable moderation of games to prevent obscene games on the platform 
 | :red_circle: |F.U.4| Provide a listing of other third-party games 
@@ -187,6 +187,8 @@ The following requirements are separated into function and nonfunctional, as des
 |:large_blue_circle:|B.A.3| Allow clients to query for information and resources pertaining to a specific game
 |:large_blue_circle:|B.A.4| Allow clients to create a game round with a specific game, and designating this client as the master client for a game round
 |:large_blue_circle:|B.A.5| Allow clients to join a game using a supplied game code. This will have the client join a game party
+|:black_circle:|B.A.6| Accept submissions for third-party developed games from the Frontend client (see F.U.1)
+|:red_circle:|B.A.7| Analyze uploaded, third-party games for malicious content |
 
 ##### 5.1.2.2 Hosting games - B.H.
 | Priority | Identifier | Requirement Description | 

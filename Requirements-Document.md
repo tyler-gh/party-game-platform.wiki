@@ -112,7 +112,7 @@ This section will encompass the detailed requirements that describe what is need
 | Symbol | Meaning |
 |:------:|:--------|
 |:large_blue_circle:| Critical feature |
-|:black_circle:| Priority feature|
+|:black_circle:| Preferred feature|
 |:red_circle:| Optional feature | 
 
 The following requirements are separated into function and nonfunctional, as described above, then segregated into their technical domains (the client-side, or "front end", and the server-side, or "back end" of the application), followed by a final division into feature summaries. The tasks are ordered first by priority as indicated by the previously mentioned symbols and then by logical order of appearance or use within the product. In addition, each requirement is given a unique identifier so that each requirement can be traced across the development of the project.

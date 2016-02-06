@@ -49,7 +49,7 @@ The Minimum Viable Product (MVP) will consist of a working version of the server
 | Feature Description | Related Requirements |
 |:--------------------|:---------------------|
 | Allow a user to connect to the platform | [F.A.1-5](#5111-accessing-the-service---fa) |
-| Allow a user to create a game | [F.C.1-5](#5112-creating-and-joining-a-game) |
+| Allow a user to create a game | [F.C.1-5](#5112-creating-and-joining-a-game---fc) |
 | Allow other users to join a created game | [F.C.6-15](#5112-creating-and-joining-a-game---fc) |
 | Allow for a group of users to play completely through a game together | [F.P.1-9](#5113-playing-a-game---fp) |
 | Be intuitive and performs well enough for most individuals to begin playing a game within 30 seconds | [F.R.1-3](#5211-front-end---fr), [B.R.1-3](#5212-back-end---br) |

@@ -8,6 +8,7 @@ The pages listed below describe the various aspects of our team, the project, an
 * [[ Team Deliverables ]]
   * [[Team Members & Organization]]
   * [[ Requirements Document ]]
+  * [[ Pert & Gantt Charts ]]
 * [[ Project Background & Introduction ]]
 * [[ Games & Platform ]]
   * [[ Fibbage ]]

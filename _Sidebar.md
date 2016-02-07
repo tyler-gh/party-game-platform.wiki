@@ -2,6 +2,7 @@
 * [[ Team Deliverables ]]
   * [[ Team Members & Organization ]]
   * [[ Requirements Document ]]
+  * [[ Pert & Gantt Charts ]] 
 * [[ Project Background & Introduction ]]
 * [[ Games & Platform ]]
   * [[ Fibbage ]]

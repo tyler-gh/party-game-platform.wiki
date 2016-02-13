@@ -3,6 +3,7 @@
 | Version | Date of Change | Brief Description | Author(s) |
 |:--------|:---------------|:------------------|:----------|
 | 1.0.0   | 12 Feb 2016    | Create Design Document | Sean Lane |
+| 1.0.1   | 12 Feb 2016    | Insert Game Definition Diagram | Tyler Davis |
 
 #### Sections
 

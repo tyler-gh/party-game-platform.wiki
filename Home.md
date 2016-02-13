@@ -6,9 +6,10 @@ The pages listed below describe the various aspects of our team, the project, an
 
 ## Wiki Pages
 * [[ Team Deliverables ]]
-  * [[Team Members & Organization]]
-  * [[ Requirements Document ]]
-  * [[ Pert & Gantt Charts ]]
+  1. [[Team Members & Organization]]
+  2. [[ Requirements Document ]]
+  3. [[ Pert & Gantt Charts ]]
+  4. [[ Design Document ]]
 * [[ Project Background & Introduction ]]
 * [[ Games & Platform ]]
   * [[ Fibbage ]]

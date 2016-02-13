@@ -21,9 +21,9 @@ The purpose of this document is to provide a written description for architectur
 
 ### 2.1 Overview
 
-![Overall Design](http://i.imgur.com/MwsV0D9.png)
+![Overall Design](http://i.imgur.com/V9ODcBG.png)
 
-The above diagram gives a high level graphical depiction of the architecture that the Party Game Platform will utilize. 
+The above diagram gives a high level graphical depiction of the architecture that the Party Game Platform will utilize. As can be seen, the entire project is divided into two main portions, the client application (or front end) and the server application (or back end). The client application is further 
 
 # 3. Server Application Design
 

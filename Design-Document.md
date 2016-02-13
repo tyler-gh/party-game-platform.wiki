@@ -106,7 +106,7 @@ Input
 **Parameters**
 
 | Name | Type | Description |
-|:----:|:----:|:-----------:|
+|:----|:----|:-----------|
 | `game_id` | `int` | **Required**. The ID of the game that should have a new instance created |
 
 **Response**  
@@ -139,7 +139,7 @@ Input
 **Parameters**
 
 | Name | Type | Description |
-|:----:|:----:|:-----------:|
+|:----|:----|:-----------|
 | `game_id` | `int` | **Required**. The ID of the game that the user wishes to play |
 | `game_instance_id` | `int` | **Required**. The ID of the game instance that has been created |
 | `user_name` | `string` | **Required**. The user name of the user joining the game |

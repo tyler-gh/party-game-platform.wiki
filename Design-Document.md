@@ -7,7 +7,6 @@
 # Sections
 
 1. [Introduction](#1-introduction)
-  * 1.1 Purpose
 2. [General Design](#2-general-design)
 3. [Server Application Design](#3-server-application-design)
 4. [Client Application Design](#4-client-application-design)
@@ -22,6 +21,8 @@ The purpose of this document is to provide a written description for architectur
 
 The following major sections provide details on the general design, followed by even further detail on sub-components within the major components of the project, the client and server applications. 
 
+[Back to the top](#sections)
+
 # 2. General Design
 
 ![Overall Design](http://i.imgur.com/V9ODcBG.png)
@@ -31,6 +32,8 @@ The above diagram gives a high level graphical depiction of the architecture tha
 1. A web server and API through which the client application is served and communicates to the platform
 2. A database that stores actions performed within games for debugging, testing, and product resiliency purposes
 3. Game definitions that dictate game logic and provide content for individual games in a modular fashion
+
+[Back to the top](#sections)
 
 # 3. Server Application Design
 
@@ -214,7 +217,44 @@ Since the anticipated use of this platform is for party games of a short duratio
 
 ### 3.3 Game Definitions
 
+Individual games on the platform are developed in JavaScript according to a predefined specification. This allows the games to developed in a modular form, separate from the server application itself, and can then be uploaded or installed as the system administrator sees fit. The game definition contains the game logic that is run within isolation on the server, in addition to containing content and resources that are sent to the client application devices for a given game instance. See the diagram below for an overview of the Game Definition:
 
+_Get tyler's chart here_
 
+[Back to the top](#sections)
 
 # 4. Client Application Design
+
+### 4.1 Technologies
+
+The client application served by the web server is a JavaScript web application that utilizes the ReactJS framework along with SCSS for managing the application style. 
+
+### 4.2 User Interface
+
+There are four principle views on the client application that a user can interact with: 
+
+#### 4.2.1 Game List
+
+![Game List](http://i.imgur.com/nH9F1it.png)
+
+This view shows a list of all of the available games on the server that can be played. By selecting a game, the option to create or join a game is given.
+
+#### 4.2.2 Create or join game
+
+![Create or join a game](http://imgur.com/eQdYLag.png)
+
+This view gives the user to create a new instance of the selected game or to join an already created game instance. If a game is created, the device used becomes an informative main display that is expected to be viewed by all players. If a game is joined, then the device is expected to be the controller for one player, and may contain information particular to said player.
+
+#### 4.2.3 Waiting room
+
+![Waiting room](http://i.imgur.com/H8svfdQ.png)
+
+This room shows the game code that other players can use to join the game instance, in addition to showing all players who have already joined this unstarted game. The option is given to start the game, indicating that all players have joined, and the game will commence after a short timer.
+
+#### 4.2.4 Game play
+
+:question: This view is still to be determined later in the course of the project.
+
+This view describes the general game play within a given game, but depending on the game definition may consist of several views. The players continue through the entire game, after they are returned to the game list view. 
+
+[Back to the top](#sections)

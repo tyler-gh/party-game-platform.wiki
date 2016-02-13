@@ -219,7 +219,7 @@ Since the anticipated use of this platform is for party games of a short duratio
 
 Individual games on the platform are developed in JavaScript according to a predefined specification. This allows the games to developed in a modular form, separate from the server application itself, and can then be uploaded or installed as the system administrator sees fit. The game definition contains the game logic that is run within isolation on the server, in addition to containing content and resources that are sent to the client application devices for a given game instance. See the diagram below for an overview of the Game Definition:
 
-_Get tyler's chart here_
+![Game Design](http://i.imgur.com/Sp73dCf.png)
 
 [Back to the top](#sections)
 
@@ -258,3 +258,4 @@ This room shows the game code that other players can use to join the game instan
 This view describes the general game play within a given game, but depending on the game definition may consist of several views. The players continue through the entire game, after they are returned to the game list view. 
 
 [Back to the top](#sections)
+

@@ -200,4 +200,21 @@ GET /ws
 }
 ```
 
+### 3.2 Database
+
+#### 3.2.1 Technologies
+
+The database is run on PostgreSQL. This was chosen based on previous experience with its syntax and ability to perform well under load for the anticipated use cases.
+
+#### 3.2.2 Schema 
+
+![Database Schema](http://i.imgur.com/UxebGRX.jpg)
+
+Since the anticipated use of this platform is for party games of a short duration, where there is no anticipated need to save game states between a gaming session of players. As a result, the database is primarily concerned with the temporary storage of actions of current games. This allows for players to resync game states in the event of disconnection during the game. In addition, this allows for games to reinstated quickly if there is a temporary outage of the server, as well as for easier debugging and testing of the platform itself.
+
+### 3.3 Game Definitions
+
+
+
+
 # 4. Client Application Design

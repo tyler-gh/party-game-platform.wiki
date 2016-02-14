@@ -9,7 +9,7 @@ The pages listed below describe the various aspects of our team, the project, an
   1. [[Team Members & Organization]]
   2. [[ Requirements Document ]]
   3. [[ Pert & Gantt Charts ]]
-  4. [Design Document](http://students.cs.byu.edu/~seanlane/design.html)
+  4. [[ Design Document ]]
 * [[ Project Background & Introduction ]]
 * [[ Games & Platform ]]
   * [[ Fibbage ]]

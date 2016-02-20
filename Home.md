@@ -10,6 +10,7 @@ The pages listed below describe the various aspects of our team, the project, an
   2. [[ Requirements Document ]]
   3. [[ Pert & Gantt Charts ]]
   4. [[ Design Document ]]
+  5. [[ Test Plan & Specification ]]
 * [[ Project Background & Introduction ]]
 * [[ Games & Platform ]]
   * [[ Fibbage ]]

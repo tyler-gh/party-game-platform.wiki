@@ -6,4 +6,4 @@ The identifiers for the individual requirements are from those given in the [Req
 
 ### Pert Chart
 
-![Party Game Platform - Pert Chart](http://i.imgur.com/qowAqwW.png)
+![Party Game Platform - Pert Chart](http://i.imgur.com/ERWYyng.png)

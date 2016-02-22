@@ -2,12 +2,10 @@
 * [Overview](Mafia#overview)
 * [Starting & Joining a Game](Mafia#starting--joining-a-game)
 * [Game Start & Category Selection](Mafia#game-start--category-selection)
-* [Playing a question (or Fibbage)](Mafia#playing-a-question-or-fibbage)
-  * [Making up a lie](Mafia#making-up-a-lie)
-  * [Selecting an answer](Mafia#selecting-an-answer)
-  * [Present the answers and results](Mafia#present-the-answers-and-results)
+* [Gameplay (or Fibbage)](Mafia#playing-a-question-or-fibbage)
+  * [Night Phase](Mafia#night-phase)
+  * [Day Phase](Mafia#day-phase)
 * [Game Progression & Finish](Mafia#game-progression--finish)
-* [Questions](Mafia#questions)
 * [Possible Features](Mafia#possible-features)
 
 # Overview
@@ -27,3 +25,59 @@ At this point, all users enter the (hopefully) short URL and once there, see a p
 ![Game Room Screen](http://i.imgur.com/iL2MbhA.png)
 
 Each user proceeds to enter a playername as well as the code from the server. The code serves to identify to which game the user belongs. After submitting the two items, another simple screen is shown that lists the name of the players in the game room, and a button to tell the server that all players have entered. The screen stays in this state until someone presses that button, and the server knows that is can continue
+
+[Back to the top](Mafia#sections)
+
+# Game Start 
+
+Mafia will require a main screen where the narrator narrates the action and game flow.
+
+The server will decide how many mafia there should be based on number of players (and maybe settings), and will randomly assign players to their roles. Each player will be notified on their device what their role is. Once the roles are assigned play starts with a night phase.
+
+
+[Back to the top](Mafia#sections)
+
+# Gameplay
+
+## Night Phase
+
+During the night all players must keep their eyes closed. At an announcement from the narrator the mafia members open theri eyes and together decide who to murder. They each enter a vote on their device, when the votes are unanimous the narrator tells the mafia to again close their eyes ant the night phase ends.  
+
+[Back to the top](Mafia#sections)
+
+
+## Day Phase
+
+The narrator informs the players when the day begins and all players open their eyes. The narrator informs them who was killed the previous night and that player is out of the game. All players then discuss and vote on who they think is a mafia. Each player enters their vote on their device. The player's name and who they voted for should be displayed on the main screen. Once all the votes have been cast the winning player is hanged by the angry townspeople and removed from the game. 
+
+
+[Back to the top](Mafia#sections)
+
+# Game Progression & Finish
+
+The game proceeds through alternating day and night cycles until all the mafia or all the innocent townspeople are killed.
+
+Once the game ends the game admin is given the option to start another game with the same players, or to exit the game room.
+
+[Back to the top](Mafia#sections)
+
+
+# Possible Features
+* Add optional roles ([Wikipedia](https://en.wikipedia.org/wiki/Mafia_(party_game)))
+* Allow admin to set optional rules at game creation
+  * ratio of mafia to innocents
+  * Anonymous voting
+  * Limit number of turns
+* Allow a user to associate their player with an account 
+  * Keep track of stats progressively across games:
+    * How they fared where
+    * How they did against who
+    * How they did as what role
+    * How early they were killed
+    * How many likes they get
+      * Total
+      * Average
+    * Progression badges
+  * Can use FB, Google, etc. login
+
+[Back to the top](Mafia#sections)

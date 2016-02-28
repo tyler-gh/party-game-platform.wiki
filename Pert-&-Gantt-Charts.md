@@ -3,7 +3,7 @@ The identifiers for the individual requirements are from those given in the [Req
 ### Gantt Chart
 
 ![Party Game Platform - Gantt Chart](http://i.imgur.com/sBkhSM7.png)
-![Gantt Chart, version 1.0](http://i.imgur.com/BgXPaoX.png)
+[Gantt Chart, version 1.0](http://i.imgur.com/BgXPaoX.png)
 
 ### Pert Chart
 

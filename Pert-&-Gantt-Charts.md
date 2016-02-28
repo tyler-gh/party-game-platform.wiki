@@ -1,4 +1,4 @@
-The identifiers for the individual requirements are from those given in the [Requirements Documents](Requirements Document#5-specific-requirements). To view a larger version of each document, right click on the image and click "View Image."
+The identifiers for the individual requirements are from those given in the [Requirements Documents](Requirements Document#5-specific-requirements). _To view a larger version of each document, right click on the image and click "View Image."_
 
 ### Gantt Chart
 

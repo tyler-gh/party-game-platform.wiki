@@ -6,7 +6,7 @@ Tyler Davis | [davityle](https://github.com/davityle)
 Luke Dickinson | [lukeadickinson](https://github.com/lukeadickinson)
 Stephen Jensen | [sjensen90](https://github.com/sjensen90)
 Sean Lane | [seanlane](https://github.com/seanlane)
-Andrew Wheeler | [Andrew, I couldn't find your GH username]()
+Andrew Wheeler | [awheeler294](https://github.com/awheeler294)
 
 #### Team Platforms
 Use | Platform | URL

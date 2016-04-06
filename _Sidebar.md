@@ -5,6 +5,7 @@
   3. [[ Pert & Gantt Charts ]] 
   4. [[ Design Document ]]
   5. [[ Test Plan & Specification ]]
+  6. [[ Video Report of Project ]]
 * [[ Project Background & Introduction ]]
 * [[ Games & Platform ]]
   * [[ Fibbage ]]
